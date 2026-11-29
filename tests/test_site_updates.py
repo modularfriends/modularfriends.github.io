@@ -15,7 +15,7 @@ class Lifecycle(unittest.TestCase):
   data=module.load('content/site-updates.json');data['events'][0].update(changes);module.save('content/site-updates.json',data)
  def test_before_and_exact_end(self):
   module.build(datetime.fromisoformat('2026-12-05T21:59:59+04:00'));self.assertIn('class="mf-ticket-event"',(self.root/'shop.html').read_text())
-  module.build(datetime.fromisoformat('2026-12-05T22:00:00+04:00'));self.assertNotIn('class="mf-ticket-event"',(self.root/'shop.html').read_text());self.assertIn('Next announcement coming soon.',(self.root/'index.html').read_text());self.assertIn('pX8Eu15SmY8',(self.root/'index.html').read_text())
+  module.build(datetime.fromisoformat('2026-12-05T22:00:00+04:00'));self.assertNotIn('class="mf-ticket-event"',(self.root/'shop.html').read_text());self.assertIn('Next announcement coming soon.',(self.root/'index.html').read_text());self.assertIn(module.load('content/site-updates.json')['current_video']['id'],(self.root/'index.html').read_text())
  def test_confirmation_guard(self):
   self.event(status='archived')
   with self.assertRaises(ValueError):module.build(datetime.fromisoformat('2026-12-06T10:00:00+04:00'))
@@ -26,6 +26,6 @@ class Lifecycle(unittest.TestCase):
   data=module.load('content/event-archive.json');record=data['events'][0];self.assertEqual(record['id'],'meetup-2026-12-05');self.assertTrue(any(s['url']=='https://ra.co/events/2595834' for s in record['sources']));record['artists']='Later verified artist';module.save('content/event-archive.json',data)
   module.build(now);data=module.load('content/event-archive.json');self.assertEqual(len([x for x in data['events'] if x['id']==record['id']]),1);self.assertEqual(data['events'][0]['artists'],'Later verified artist')
  def test_new_video_keeps_previous(self):
-  data=module.load('content/site-updates.json');data['current_video']=dict(data['current_video'],id='abcdefghijk',title='Verified next release');module.save('content/site-updates.json',data);module.build(datetime.fromisoformat('2026-11-28T12:00:00+04:00'));module.build(datetime.fromisoformat('2026-11-28T12:00:00+04:00'))
-  data=module.load('content/site-updates.json');self.assertEqual([x['id'] for x in data['videos']],['abcdefghijk','pX8Eu15SmY8']);self.assertIn('watch?v=pX8Eu15SmY8',(self.root/'shop.html').read_text())
+  data=module.load('content/site-updates.json');previous_ids=[x['id'] for x in data['videos']];data['current_video']=dict(data['current_video'],id='abcdefghijk',title='Verified next release');module.save('content/site-updates.json',data);module.build(datetime.fromisoformat('2026-11-28T12:00:00+04:00'));module.build(datetime.fromisoformat('2026-11-28T12:00:00+04:00'))
+  data=module.load('content/site-updates.json');self.assertEqual([x['id'] for x in data['videos']],['abcdefghijk']+previous_ids);self.assertIn('watch?v=pX8Eu15SmY8',(self.root/'shop.html').read_text())
 if __name__=='__main__':unittest.main()
