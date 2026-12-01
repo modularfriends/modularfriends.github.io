@@ -21,3 +21,13 @@
 #upcoming{padding:36px 0 40px!important}#upcoming .upcoming-intro{margin:24px 0!important;gap:30px}#upcoming .upcoming-intro h2{font-size:clamp(36px,4.5vw,60px)!important;line-height:1!important;letter-spacing:-.065em}#upcoming .upcoming-intro>p{font-size:14px!important;line-height:1.5;max-width:460px}
 #upcoming .upcoming-event-layout .random-fridays-poster{width:100%!important;max-width:100%!important;min-width:0}#upcoming .upcoming-event-layout .upcoming-card{display:block!important;gap:0;padding:0!important}
 @media(max-width:500px){#upcoming .upcoming-intro{display:block!important}#upcoming .upcoming-intro>p{margin-top:18px}}
+
+/* A full-width event row followed by two equally sized new-video cards. */
+#upcoming .mf-new-videos{margin-top:28px}#upcoming .mf-new-videos-heading{font-size:24px;line-height:1.1;margin:0 0 18px;letter-spacing:-.035em}
+#upcoming .mf-news-events .upcoming-event-layout{grid-template-columns:150px minmax(0,1fr)}
+#upcoming .mf-new-videos .mf-video-frame{max-width:none}
+#upcoming .upcoming-release-copy{display:flex;flex-direction:column;flex:1}
+#upcoming .upcoming-release-watch{margin-top:auto;align-self:flex-start}
+.mf-latest-videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;grid-column:1/-1}.mf-latest-videos .mf-latest-video{margin:0;min-width:0}
+@media(max-width:850px){.mf-latest-videos{grid-template-columns:1fr}}
+@media(max-width:500px){#upcoming .mf-news-events .upcoming-event-layout{grid-template-columns:110px minmax(0,1fr)}}

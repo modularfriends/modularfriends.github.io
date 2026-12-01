@@ -24,29 +24,60 @@
     }
   ],
   "current_video": {
-    "id": "6tXutlr-kkI",
-    "title": "MANIPURA — NEROLIKID × AGAVA | Modular and Pedalboard — Home Session",
-    "description": "An audiovisual work by MANIPURA, with sound by NEROLIKID × AGAVA from Modular and Pedalboard — Home Session. Watch the new work on YouTube.",
+    "id": "xX-naXUypto",
+    "title": "LIAMEORE — IT3 the Way out the Smoke | AGAVA × MASA TRIPPIN — Live from TOFU Sessions",
+    "description": "LIAMEORE’s visuals meet live electronic improvisation by AGAVA × Masa Trippin, recorded at TOFU Sessions.",
     "visuals": [
       {
-        "name": "MANIPURA",
-        "url": "https://www.instagram.com/_manipuraa_/"
+        "name": "LIAMEORE",
+        "url": "https://www.instagram.com/liameore.play/"
       }
     ],
     "sound": [
       {
-        "name": "NEROLIKID",
-        "url": "https://www.instagram.com/nerolikid/"
-      },
-      {
         "name": "AGAVA",
         "url": "https://www.instagram.com/levan_shan/"
+      },
+      {
+        "name": "Masa Trippin",
+        "url": "https://www.instagram.com/zamasatrippin/"
       }
     ],
-    "published_at": "2026-12-01T12:24:32+00:00",
-    "publication_note": "Public title, publication timestamp, artist roles and links verified against the official Modular Friends YouTube channel Atom feed on 1 December 2026."
+    "partner": {
+      "name": "TOFU Sessions",
+      "url": "https://www.instagram.com/tofusessions/"
+    },
+    "published_at": "2026-12-01",
+    "publication_note": "Published in official YouTube Studio; processing and checks complete with no issues."
   },
   "videos": [
+    {
+      "id": "xX-naXUypto",
+      "title": "LIAMEORE — IT3 the Way out the Smoke | AGAVA × MASA TRIPPIN — Live from TOFU Sessions",
+      "description": "LIAMEORE’s visuals meet live electronic improvisation by AGAVA × Masa Trippin, recorded at TOFU Sessions.",
+      "visuals": [
+        {
+          "name": "LIAMEORE",
+          "url": "https://www.instagram.com/liameore.play/"
+        }
+      ],
+      "sound": [
+        {
+          "name": "AGAVA",
+          "url": "https://www.instagram.com/levan_shan/"
+        },
+        {
+          "name": "Masa Trippin",
+          "url": "https://www.instagram.com/zamasatrippin/"
+        }
+      ],
+      "partner": {
+        "name": "TOFU Sessions",
+        "url": "https://www.instagram.com/tofusessions/"
+      },
+      "published_at": "2026-12-01",
+      "publication_note": "Published in official YouTube Studio; processing and checks complete with no issues."
+    },
     {
       "id": "6tXutlr-kkI",
       "title": "MANIPURA — NEROLIKID × AGAVA | Modular and Pedalboard — Home Session",
