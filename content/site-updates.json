@@ -24,29 +24,52 @@
     }
   ],
   "current_video": {
-    "id": "BZQxzQMkiJQ",
-    "title": "LIAMEORE — Masa Trippin × AGAVA | Rec Session 2, Track 2",
-    "description": "LIAMEORE’s visuals meet Rec Session 2, Track 2 by Masa Trippin and AGAVA. Watch the new audiovisual work on YouTube.",
+    "id": "6tXutlr-kkI",
+    "title": "MANIPURA — NEROLIKID × AGAVA | Modular and Pedalboard — Home Session",
+    "description": "An audiovisual work by MANIPURA, with sound by NEROLIKID × AGAVA from Modular and Pedalboard — Home Session. Watch the new work on YouTube.",
     "visuals": [
       {
-        "name": "LIAMEORE",
-        "url": "https://www.instagram.com/liameore.play/"
+        "name": "MANIPURA",
+        "url": "https://www.instagram.com/_manipuraa_/"
       }
     ],
     "sound": [
       {
-        "name": "Masa Trippin",
-        "url": "https://www.instagram.com/zamasatrippin/"
+        "name": "NEROLIKID",
+        "url": "https://www.instagram.com/nerolikid/"
       },
       {
         "name": "AGAVA",
         "url": "https://www.instagram.com/levan_shan/"
       }
     ],
-    "published_at": "2026-11-30",
-    "publication_note": "Published and verified on the public YouTube watch page on 30 November 2026 (Asia/Tbilisi)."
+    "published_at": "2026-12-01T12:24:32+00:00",
+    "publication_note": "Public title, publication timestamp, artist roles and links verified against the official Modular Friends YouTube channel Atom feed on 1 December 2026."
   },
   "videos": [
+    {
+      "id": "6tXutlr-kkI",
+      "title": "MANIPURA — NEROLIKID × AGAVA | Modular and Pedalboard — Home Session",
+      "description": "An audiovisual work by MANIPURA, with sound by NEROLIKID × AGAVA from Modular and Pedalboard — Home Session. Watch the new work on YouTube.",
+      "visuals": [
+        {
+          "name": "MANIPURA",
+          "url": "https://www.instagram.com/_manipuraa_/"
+        }
+      ],
+      "sound": [
+        {
+          "name": "NEROLIKID",
+          "url": "https://www.instagram.com/nerolikid/"
+        },
+        {
+          "name": "AGAVA",
+          "url": "https://www.instagram.com/levan_shan/"
+        }
+      ],
+      "published_at": "2026-12-01T12:24:32+00:00",
+      "publication_note": "Public title, publication timestamp, artist roles and links verified against the official Modular Friends YouTube channel Atom feed on 1 December 2026."
+    },
     {
       "id": "BZQxzQMkiJQ",
       "title": "LIAMEORE — Masa Trippin × AGAVA | Rec Session 2, Track 2",
