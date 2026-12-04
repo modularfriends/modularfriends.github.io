@@ -36,3 +36,9 @@ Do not send email, newsletters or DMs as part of this website workflow. Luma cal
 ## Media
 
 Reuse original files and links. One asset has one primary event-named storage location; do not duplicate, delete historical media or create empty folders. Meetup existing canonical Drive folder: https://drive.google.com/drive/folders/1UWl5vNSR0gk993TBNXdiGFP-sjynUVpk (poster subfolder 1xs7_WG_b2d3ATBEh-t06GNJ-pBNmb22q). The existing website poster is a delivery rendition, not another canonical source. Add photos/video/participants only when verified and available.
+
+## Lumos — 13 December 2026
+
+`lumos-2026-12-13`: Meditative Music Evening at Lumos, 16:00–22:00 Asia/Tbilisi; Modular Friends live 20:00–22:00. 35 GEL. Registration and payment belong to Lumos at https://www.lumos.ge/workshops/meditative-music-evening-at-lumos . Luma listing https://luma.com/duvzmv3b (`evt-MRrju35iBjcqIxq`) contains both original language versions; website historical page `events/2026-12-13-lumos.html` is English only. Do not conflate with the previously discussed December 12 poster brief. Original English Facebook introduction had 17:00; corrected to 16:00 using the official event schedule, Georgian description, Lumos website and Instagram programme.
+
+Paid/external events use `registration_url`, `registration_label`, `entry_label`, `ticket_notice` and `category`; never label these FREE REGISTRATION or voluntary donations. Defaults preserve the December 5 free Meetup. Retain `description_full_en` in the unnumbered archive after confirmed completion, together with original poster and official registration/Luma/Facebook/Instagram sources. No automatic outgoing newsletter is authorized by this content workflow.

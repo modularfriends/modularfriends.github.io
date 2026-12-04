@@ -25,8 +25,8 @@ def build(now=None):
         if item['status']=='archived':
             if not item.get('completion_confirmed') or datetime.fromisoformat(item['ends_at'])>now:
                 raise ValueError('Archiving requires confirmed completion and an elapsed end time')
-            sources=[{'label':label,'url':item[key]} for label,key in [('Event details','page'),('Luma','luma'),('Resident Advisor','ra')] if item.get(key)]
-            record=dict(id=item['id'],title=item['title'],date=item['date'],date_label=item['date_label'],venue=item['venue'],artists=item.get('artists',''),visuals=item.get('visuals',''),description=item['description']+' '+item['support'],image=item['image'],image_kind='Original event poster',sources=sources,verification_notes='Completion confirmed from official event sources.',media_folder=item.get('media_folder',''))
+            sources=[{'label':label,'url':item[key]} for label,key in [('Event details','page'),('Luma','luma'),('Resident Advisor','ra'),('Registration','registration_url')] if item.get(key)]
+            record=dict(id=item['id'],title=item['title'],date=item['date'],date_label=item['date_label'],venue=item['venue'],artists=item.get('artists',''),visuals=item.get('visuals',''),description=item.get('description_full_en',item['description'])+' '+item['support'],image=item['image'],image_kind='Original event poster',sources=sources,verification_notes='Completion confirmed from official event sources.',media_folder=item.get('media_folder',''))
             existing=next((i for i,x in enumerate(archive['events']) if x['id']==item['id']),None)
             if existing is None: archive['events'].append(record);changed=True
             # Preserve all subsequently supplied historical media/credits.
@@ -37,9 +37,14 @@ def build(now=None):
     for item in upcoming:
         img=f'<img src="{e(item["image"])}" alt="{e(item["title"])} — original event poster" width="1080" height="1350" loading="lazy"/>'
         copy=f'<h3>{e(item["title"])}</h3><p><time datetime="{e(item["starts_at"])}">{e(item["date_label"])}</time></p><p>{e(item["venue"])}</p><p>{e(item["description"])}</p>'
-        actions=f'<a href="{e(item["luma"])}">FREE REGISTRATION ↗</a><a href="{e(item["page"])}">EVENT DETAILS ↗</a>'
-        cards.append(f'<article class="upcoming-event-layout" data-event-end="{e(item["ends_at"])}"><figure class="random-fridays-poster"><a href="{e(item["page"])}">{img}</a></figure><div class="upcoming-card"><small>COMMUNITY &amp; JAM SESSION</small>{copy}<p>{e(item["support"])}</p><div class="upcoming-links">{actions}</div></div></article>')
-        tickets.append(f'<div class="mf-ticket-event" data-event-end="{e(item["ends_at"])}"><a class="mf-ticket-poster" href="{e(item["page"])}">{img}</a><div>{copy}<p><strong>FREE ENTRY / VOLUNTARY DONATIONS</strong></p><p>All donations support Modular Friends.</p><a class="button" href="{e(item["luma"])}">FREE REGISTRATION ↗</a></div></div>')
+        registration_url=item.get('registration_url',item['luma'])
+        registration_label=item.get('registration_label','FREE REGISTRATION')
+        category=item.get('category','COMMUNITY & JAM SESSION')
+        entry_label=item.get('entry_label','FREE ENTRY / VOLUNTARY DONATIONS')
+        ticket_notice=item.get('ticket_notice','All donations support Modular Friends.')
+        actions=f'<a href="{e(registration_url)}">{e(registration_label)} ↗</a><a href="{e(item["page"])}">EVENT DETAILS ↗</a>'
+        cards.append(f'<article class="upcoming-event-layout" data-event-end="{e(item["ends_at"])}"><figure class="random-fridays-poster"><a href="{e(item["page"])}">{img}</a></figure><div class="upcoming-card"><small>{e(category)}</small>{copy}<p>{e(item["support"])}</p><div class="upcoming-links">{actions}</div></div></article>')
+        tickets.append(f'<div class="mf-ticket-event" data-event-end="{e(item["ends_at"])}"><a class="mf-ticket-poster" href="{e(item["page"])}">{img}</a><div>{copy}<p><strong>{e(entry_label)}</strong></p><p>{e(ticket_notice)}</p><a class="button" href="{e(registration_url)}">{e(registration_label)} ↗</a></div></div>')
     v=data['current_video']; seen=set(); history=[]
     for video in [v]+data['videos']:
         if video['id'] not in seen: history.append(video);seen.add(video['id'])

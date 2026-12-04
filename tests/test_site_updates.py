@@ -10,6 +10,7 @@ class Lifecycle(unittest.TestCase):
   (self.root/'content').mkdir()
   for name in ['index.html','shop.html','content/site-updates.json','content/event-archive.json']:(self.root/name).write_text((self.original/name).read_text())
   module.ROOT=self.root
+  data=module.load('content/site-updates.json');data['events']=data['events'][:1];module.save('content/site-updates.json',data)
  def tearDown(self):module.ROOT=self.original;self.temp.cleanup()
  def event(self,**changes):
   data=module.load('content/site-updates.json');data['events'][0].update(changes);module.save('content/site-updates.json',data)
@@ -28,4 +29,7 @@ class Lifecycle(unittest.TestCase):
  def test_new_video_keeps_previous(self):
   data=module.load('content/site-updates.json');previous_ids=[x['id'] for x in data['videos']];data['current_video']=dict(data['current_video'],id='abcdefghijk',title='Verified next release');module.save('content/site-updates.json',data);module.build(datetime.fromisoformat('2026-11-28T12:00:00+04:00'));module.build(datetime.fromisoformat('2026-11-28T12:00:00+04:00'))
   data=module.load('content/site-updates.json');self.assertEqual([x['id'] for x in data['videos']],['abcdefghijk']+previous_ids);self.assertIn('watch?v=pX8Eu15SmY8',(self.root/'shop.html').read_text())
+ def test_paid_external_event_keeps_correct_registration(self):
+  data=module.load('content/site-updates.json');original=json.loads((self.original/'content/site-updates.json').read_text());paid=next(x for x in original['events'] if x['id']=='lumos-2026-12-13');data['events'].append(paid);module.save('content/site-updates.json',data)
+  module.build(datetime.fromisoformat('2026-12-06T10:00:00+04:00'));page=(self.root/'shop.html').read_text();region=page.split('<!-- MF:TICKETS:START -->')[1].split('<!-- MF:TICKETS:END -->')[0];self.assertIn('REGISTER WITH LUMOS',region);self.assertIn('35 GEL',region);self.assertNotIn('FREE REGISTRATION',region);self.assertNotIn('VOLUNTARY DONATIONS',region);self.assertIn(paid['registration_url'],region)
 if __name__=='__main__':unittest.main()
