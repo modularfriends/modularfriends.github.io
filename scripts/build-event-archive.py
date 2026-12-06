@@ -6,6 +6,16 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 data = json.loads((ROOT / 'content/event-archive.json').read_text())
+from datetime import datetime, timezone
+# Announced unnumbered activities stay in the same chronological Events list.
+# The latest announcement is featured; Meetup and all previous activities remain expandable.
+updates=json.loads((ROOT/'content/site-updates.json').read_text())
+known={x['id'] for x in data['events']}
+for x in updates['events']:
+    if x['id'] not in known:
+        upcoming=datetime.fromisoformat(x['ends_at'])>datetime.now(timezone.utc)
+        data['events'].append(dict(id=x['id'],title=x['title'],date=x['date'],date_label=('UPCOMING · ' if upcoming else '')+x['date_label'],venue=x['venue'],artists=x.get('artists',''),visuals=x.get('visuals',''),description=x.get('description_full_en',x['description'])+' '+x['support'],image=x['image'],image_kind='Original event poster',sources=[dict(label=label,url=x[key]) for label,key in [('Event details','page'),('Luma','luma'),('Resident Advisor','ra')] if x.get(key)]))
+data['events'].sort(key=lambda x:x.get('date') or '',reverse=True)
 page = (ROOT / 'index.html').read_text()
 e = lambda text: escape(str(text or ''), quote=True)
 

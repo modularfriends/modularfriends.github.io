@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-12-06",
   "audit": {
     "instagram_profile": "https://www.instagram.com/modular_friends/",
     "visible_profile_posts_reviewed": 106,
@@ -300,6 +300,34 @@
     }
   ],
   "events": [
+    {
+      "id": "meetup-2026-12-05",
+      "title": "MODULAR FRIENDS MEETUP",
+      "date": "2026-12-05",
+      "date_label": "5 December 2026 | 16:00",
+      "venue": "Plant Lovers — Niaghvari St. 4A, Tbilisi",
+      "artists": "",
+      "visuals": "",
+      "description": "Explore modular synthesis, meet the artists and join a collective live jam session. Donations are welcome. All donations support Modular Friends.",
+      "image": "assets/mf-meetup-2026-12-05.webp",
+      "image_kind": "Original event poster",
+      "sources": [
+        {
+          "label": "Event details",
+          "url": "events/2026-12-05-meetup.html"
+        },
+        {
+          "label": "Luma",
+          "url": "https://luma.com/afkx210b"
+        },
+        {
+          "label": "Resident Advisor",
+          "url": "https://ra.co/events/2595834"
+        }
+      ],
+      "verification_notes": "Completion confirmed from official event sources.",
+      "media_folder": "https://drive.google.com/drive/folders/1UWl5vNSR0gk993TBNXdiGFP-sjynUVpk"
+    },
     {
       "id": "suphevs",
       "title": "Modular Friends @ Suphevs",

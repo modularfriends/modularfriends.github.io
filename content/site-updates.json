@@ -16,8 +16,8 @@
       "page": "events/2026-12-05-meetup.html",
       "luma": "https://luma.com/afkx210b",
       "ra": "https://ra.co/events/2595834",
-      "status": "upcoming",
-      "completion_confirmed": false,
+      "status": "archived",
+      "completion_confirmed": true,
       "artists": "",
       "visuals": "",
       "media_folder": "https://drive.google.com/drive/folders/1UWl5vNSR0gk993TBNXdiGFP-sjynUVpk"
@@ -52,6 +52,31 @@
       ],
       "verification_notes": "Verified 4 December 2026. Start 16:00 confirmed by Lumos, Georgian copy, Instagram and Facebook event schedule; corrected English introduction typo 17:00. Keep separate from any previously discussed December 12 event.",
       "luma_event_id": "evt-MRrju35iBjcqIxq"
+    },
+    {
+      "id": "suphevs-2026-12-12",
+      "title": "MODULAR FRIENDS × SUPHEVS BAR",
+      "date": "2026-12-12",
+      "starts_at": "2026-12-12T19:00:00+04:00",
+      "ends_at": "2026-12-12T23:00:00+04:00",
+      "date_label": "12 December | Doors 19:00",
+      "venue": "Suphevs Bar — 64 Dimitri Uznadze Street, Tbilisi, Georgia",
+      "description": "Live electronic music, modular synthesis and visual experimentation. Live sets: Masa Trippin, AGAVA, Shota, Spilled Ambiances and Wayward Atom. Visuals: Nitartebi and Liameore.",
+      "description_full_en": "MODULAR FRIENDS × SUPHEVS BAR\n\nAn evening of live electronic music, modular synthesis and visual experimentation.\n\nLIVE SETS\nMasa Trippin · AGAVA · Shota · Spilled Ambiances · Wayward Atom\n\nFive distinct approaches to live sound, exploring texture, rhythm and improvisation.\n\nVISUAL ARTISTS\nNitartebi · Liameore\n\nLive visuals bringing another dimension to the evening.\n\nNEW FRIENDS\nFood made with love by @lisa_hyphy\nHandmade leather accessories from Aura Shop — @aurashop_tbilisi\n\nSaturday, 12 December · Doors 19:00\nSuphevs Bar — 64 Dimitri Uznadze Street, Tbilisi\n\nAdvance: 10 GEL\nAt the door: 15 GEL\n\nFor advance tickets, send a DM to @modular_friends. Tickets will also be available at the door.\n\nNo two sets alike.",
+      "support": "Food made with love by @lisa_hyphy. Handmade leather accessories from Aura Shop — @aurashop_tbilisi.",
+      "image": "assets/suphevs-2026-12-12-post.jpg",
+      "page": "events/2026-12-12-suphevs.html",
+      "luma": "",
+      "registration_url": "https://www.instagram.com/modular_friends/",
+      "registration_label": "ADVANCE TICKETS VIA DM",
+      "entry_label": "ADVANCE 10 GEL / AT THE DOOR 15 GEL",
+      "ticket_notice": "For advance tickets, message @modular_friends on Instagram. Tickets will also be available at the door.",
+      "category": "LIVE MODULAR / VISUAL ART",
+      "status": "upcoming",
+      "completion_confirmed": false,
+      "artists": "Masa Trippin; AGAVA; Shota; Spilled Ambiances; Wayward Atom",
+      "visuals": "Nitartebi; Liameore",
+      "verification_notes": "23:00 end retained from previous Suphevs event under owner instruction to keep previous conditions. Paid tickets handled directly via official Instagram DM; no online payment workflow."
     }
   ],
   "current_video": {
