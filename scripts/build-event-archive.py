@@ -6,16 +6,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 data = json.loads((ROOT / 'content/event-archive.json').read_text())
-from datetime import datetime, timezone
-# Announced unnumbered activities stay in the same chronological Events list.
-# The latest announcement is featured; Meetup and all previous activities remain expandable.
-updates=json.loads((ROOT/'content/site-updates.json').read_text())
-known={x['id'] for x in data['events']}
-for x in updates['events']:
-    if x['id'] not in known:
-        upcoming=datetime.fromisoformat(x['ends_at'])>datetime.now(timezone.utc)
-        data['events'].append(dict(id=x['id'],title=x['title'],date=x['date'],date_label=('UPCOMING · ' if upcoming else '')+x['date_label'],venue=x['venue'],artists=x.get('artists',''),visuals=x.get('visuals',''),description=x.get('description_full_en',x['description'])+' '+x['support'],image=x['image'],image_kind='Original event poster',sources=[dict(label=label,url=x[key]) for label,key in [('Event details','page'),('Luma','luma'),('Resident Advisor','ra')] if x.get(key)]))
-data['events'].sort(key=lambda x:x.get('date') or '',reverse=True)
 page = (ROOT / 'index.html').read_text()
 e = lambda text: escape(str(text or ''), quote=True)
 
@@ -37,9 +27,15 @@ def card(item):
 
 def panel(items, title, id, gallery=''):
     latest, *earlier = items
+    upcoming_links=''
+    if id=='eventArchive':
+        from datetime import datetime, timezone
+        updates=json.loads((ROOT/'content/site-updates.json').read_text())
+        future=sorted((x for x in updates['events'] if x['status']=='upcoming' and datetime.fromisoformat(x['ends_at'])>datetime.now(timezone.utc)),key=lambda x:x['starts_at'])
+        upcoming_links='<div class="archive-sources" aria-label="Upcoming events">'+''.join(f'<a href="{e(x["page"])}">UPCOMING · {e(x["date_label"])} · {e(x["title"])}</a>' for x in future)+'</div>' if future else ''
     return f'''<div class="archive-panel" aria-labelledby="{id}-title">
     <div class="archive-panel-heading"><h2 id="{id}-title">{title}.</h2><span>{len(items):02} / LIVE ARCHIVE</span></div>
-    <article class="archive-feature" id="archive-{e(latest['id'])}">{poster(latest,True)}<div class="archive-feature-copy"><p class="edition-card-date">{e(latest['date_label'])}</p><h3>{e(latest['title'])}</h3><p class="archive-venue">{e(latest['venue'])}</p>{body(latest)}</div></article>
+    {upcoming_links}<article class="archive-feature" id="archive-{e(latest['id'])}">{poster(latest,True)}<div class="archive-feature-copy"><p class="edition-card-date">{e(latest['date_label'])}</p><h3>{e(latest['title'])}</h3><p class="archive-venue">{e(latest['venue'])}</p>{body(latest)}</div></article>
     <details class="editions-archive" id="{id}"><summary><span class="editions-show-more">SHOW MORE {title} +</span><span class="editions-show-less">SHOW FEWER {title} −</span><span class="editions-archive-count">{len(earlier)} EARLIER</span></summary><div class="edition-archive-content"><div class="archive-entry-list">{''.join(card(x) for x in earlier)}</div>{gallery}</div></details></div>'''
 
 start = page.index('<section class="chap container editions-compact" id="events">')
