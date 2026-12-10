@@ -79,36 +79,94 @@
       "verification_notes": "23:00 end retained from previous Suphevs event under owner instruction to keep previous conditions. Paid tickets handled directly via official Instagram DM; no online payment workflow.",
       "luma_event_id": "evt-NUY7B0Mdz9qofob",
       "ra": "https://ra.co/events/2602243"
+    },
+    {
+      "id": "space-one-2026-12-11",
+      "title": "AGAVA × Masa Trippin — Space One",
+      "date": "2026-12-11",
+      "starts_at": "2026-12-11T21:00:00+04:00",
+      "ends_at": "2026-12-12T08:00:00+04:00",
+      "date_label": "11 December | Doors 21:00",
+      "venue": "Space One / Left Bank — 10 Dodo Abashidze Street, Tbilisi",
+      "description": "AGAVA × Masa Trippin perform a live modular set at Space One as part of Left Bank Clubnight. Also in Space One: Atticus and Hisho.",
+      "description_full_en": "AGAVA × Masa Trippin perform a live modular set at Space One as part of Left Bank Clubnight: Zurkin • IAMEA • Trotsky. Space One / Selector Picks: AGAVA & Masa Trippin (live), Atticus, Hisho. Outdoors / Fantastic Planet Takeover: Zurkin, IAMEA, Trotsky. Doors 21:00 on Friday, 11 December; the overall clubnight ends at 08:00 on 12 December. The exact AGAVA × Masa Trippin set time has not been announced. Entry: 30 GEL. 18+. ID or passport mandatory. No photo, no video. Tickets via Resident Advisor or at the door; RA service fees apply and a ticket does not guarantee entry.",
+      "support": "30 GEL. 18+. ID / passport required. No photo or video.",
+      "image": "assets/space-one-2026-12-11.webp",
+      "page": "events/2026-12-11-space-one.html",
+      "luma": "https://luma.com/modularfriends",
+      "ra": "https://ra.co/events/2603986",
+      "registration_url": "https://ra.co/events/2603986",
+      "registration_label": "TICKETS ON RESIDENT ADVISOR",
+      "entry_label": "30 GEL / 18+",
+      "ticket_notice": "Tickets on RA or at the door. RA service fees apply; ticket purchase does not guarantee entry.",
+      "category": "LIVE MODULAR / SPACE ONE",
+      "status": "upcoming",
+      "completion_confirmed": false,
+      "artists": "AGAVA; Masa Trippin",
+      "visuals": "",
+      "source_urls": [
+        "https://ra.co/events/2603986",
+        "https://leftbank.club/",
+        "https://www.instagram.com/stories/modular_friends/"
+      ],
+      "verification_notes": "Verified 10 December against official Left Bank website, RA listing and official MF Story. Event opening and overall clubnight end are not the live set time."
     }
   ],
   "current_video": {
-    "id": "xX-naXUypto",
-    "title": "MODULAR FRIENDS — LIAMEORE × AGAVA × Masa Trippin | IT3 the Way out the Smoke",
-    "description": "IT3 the Way out the Smoke — an audiovisual collaboration by LIAMEORE, AGAVA and Masa Trippin. Visuals by LIAMEORE; sound by AGAVA and Masa Trippin, recorded at TOFU Sessions.",
+    "id": "kHvkMxRwWqA",
+    "title": "TECH 2 - SHOTA x AGAVA",
+    "description": "TECH 2 — sound by SHOTA × AGAVA, video by Pxali, edited by Nerolikid. Watch the full audiovisual work on YouTube.",
     "visuals": [
       {
-        "name": "LIAMEORE",
-        "url": "https://www.instagram.com/liameore.play/"
+        "name": "Pxali",
+        "url": "https://www.instagram.com/giopxaladze/"
       }
     ],
     "sound": [
       {
-        "name": "AGAVA",
-        "url": "https://www.instagram.com/levan_shan/"
+        "name": "SHOTA",
+        "url": "https://www.instagram.com/shotik_oo/"
       },
       {
-        "name": "Masa Trippin",
-        "url": "https://www.instagram.com/zamasatrippin/"
+        "name": "AGAVA",
+        "url": "https://www.instagram.com/levan_shan/"
       }
     ],
-    "partner": {
-      "name": "TOFU Sessions",
-      "url": "https://www.instagram.com/tofusessions/"
+    "editor": {
+      "name": "Nerolikid",
+      "url": "https://www.instagram.com/nerolikid/"
     },
-    "published_at": "2026-12-01",
-    "publication_note": "YouTube title and description corrected and saved in official YouTube Studio on 2 December 2026 (Asia/Tbilisi). Naming convention: MODULAR FRIENDS — artist names | work title. Keep LIAMEORE, AGAVA and Masa Trippin together as the artists; TOFU Sessions is the audio source."
+    "published_at": "2026-12-10",
+    "publication_note": "Published from Unlisted to Public in official YouTube Studio on 10 December 2026; verified public watch page. Existing title retained. Video credit spelling Pxali retained from owner-uploaded metadata; official account supplied by owner. Edited by Nerolikid."
   },
   "videos": [
+    {
+      "id": "kHvkMxRwWqA",
+      "title": "TECH 2 - SHOTA x AGAVA",
+      "description": "TECH 2 — sound by SHOTA × AGAVA, video by Pxali, edited by Nerolikid. Watch the full audiovisual work on YouTube.",
+      "visuals": [
+        {
+          "name": "Pxali",
+          "url": "https://www.instagram.com/giopxaladze/"
+        }
+      ],
+      "sound": [
+        {
+          "name": "SHOTA",
+          "url": "https://www.instagram.com/shotik_oo/"
+        },
+        {
+          "name": "AGAVA",
+          "url": "https://www.instagram.com/levan_shan/"
+        }
+      ],
+      "editor": {
+        "name": "Nerolikid",
+        "url": "https://www.instagram.com/nerolikid/"
+      },
+      "published_at": "2026-12-10",
+      "publication_note": "Published from Unlisted to Public in official YouTube Studio on 10 December 2026; verified public watch page. Existing title retained. Video credit spelling Pxali retained from owner-uploaded metadata; official account supplied by owner. Edited by Nerolikid."
+    },
     {
       "id": "xX-naXUypto",
       "title": "MODULAR FRIENDS — LIAMEORE × AGAVA × Masa Trippin | IT3 the Way out the Smoke",
