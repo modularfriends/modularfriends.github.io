@@ -27,15 +27,9 @@ def card(item):
 
 def panel(items, title, id, gallery=''):
     latest, *earlier = items
-    upcoming_links=''
-    if id=='eventArchive':
-        from datetime import datetime, timezone
-        updates=json.loads((ROOT/'content/site-updates.json').read_text())
-        future=sorted((x for x in updates['events'] if x['status']=='upcoming' and datetime.fromisoformat(x['ends_at'])>datetime.now(timezone.utc)),key=lambda x:x['starts_at'])
-        upcoming_links='<div class="archive-sources" aria-label="Upcoming events">'+''.join(f'<a href="{e(x["page"])}">UPCOMING · {e(x["date_label"])} · {e(x["title"])}</a>' for x in future)+'</div>' if future else ''
     return f'''<div class="archive-panel" aria-labelledby="{id}-title">
     <div class="archive-panel-heading"><h2 id="{id}-title">{title}.</h2><span>{len(items):02} / LIVE ARCHIVE</span></div>
-    {upcoming_links}<article class="archive-feature" id="archive-{e(latest['id'])}">{poster(latest,True)}<div class="archive-feature-copy"><p class="edition-card-date">{e(latest['date_label'])}</p><h3>{e(latest['title'])}</h3><p class="archive-venue">{e(latest['venue'])}</p>{body(latest)}</div></article>
+    <article class="archive-feature" id="archive-{e(latest['id'])}">{poster(latest,True)}<div class="archive-feature-copy"><p class="edition-card-date">{e(latest['date_label'])}</p><h3>{e(latest['title'])}</h3><p class="archive-venue">{e(latest['venue'])}</p>{body(latest)}</div></article>
     <details class="editions-archive" id="{id}"><summary><span class="editions-show-more">SHOW MORE {title} +</span><span class="editions-show-less">SHOW FEWER {title} −</span><span class="editions-archive-count">{len(earlier)} EARLIER</span></summary><div class="edition-archive-content"><div class="archive-entry-list">{''.join(card(x) for x in earlier)}</div>{gallery}</div></details></div>'''
 
 start = page.index('<section class="chap container editions-compact" id="events">')
@@ -50,7 +44,7 @@ if not gallery or not youtube:
     raise ValueError('Existing gallery / video entry point was not found; refusing to remove it.')
 section = '<section class="chap container editions-compact" id="events"><div class="section-tag"><span>004 / EDITIONS &amp; EVENTS</span><span>NO TWO SETS ALIKE / THE LIVE ARCHIVE</span></div><div class="archive-intro"><p>Live sessions, shared spaces and unrepeatable moments.</p><p>Numbered editions and other gatherings — in Georgia and beyond.</p></div><div class="archive-columns">' + panel(data['editions'],'EDITIONS','editionArchive',gallery) + panel(data['events'],'EVENTS','eventArchive') + '</div>' + youtube + '</section>'
 page = page[:start] + section + page[end:]
-link = '<link rel="stylesheet" href="assets/event-archive.css?v=20261210-layout"/>'
+link = '<link rel="stylesheet" href="assets/event-archive.css?v=20261210-grid2"/>'
 if link not in page:
     page = page.replace('</head>', link + '</head>')
 (ROOT / 'index.html').write_text(page)
