@@ -42,3 +42,11 @@ Reuse original files and links. One asset has one primary event-named storage lo
 `lumos-2026-12-13`: Meditative Music Evening at Lumos, 16:00–22:00 Asia/Tbilisi; Modular Friends live 20:00–22:00. 35 GEL. Registration and payment belong to Lumos at https://www.lumos.ge/workshops/meditative-music-evening-at-lumos . Luma listing https://luma.com/duvzmv3b (`evt-MRrju35iBjcqIxq`) contains both original language versions; website historical page `events/2026-12-13-lumos.html` is English only. Do not conflate with the previously discussed December 12 poster brief. Original English Facebook introduction had 17:00; corrected to 16:00 using the official event schedule, Georgian description, Lumos website and Instagram programme.
 
 Paid/external events use `registration_url`, `registration_label`, `entry_label`, `ticket_notice` and `category`; never label these FREE REGISTRATION or voluntary donations. Defaults preserve the December 5 free Meetup. Retain `description_full_en` in the unnumbered archive after confirmed completion, together with original poster and official registration/Luma/Facebook/Instagram sources. No automatic outgoing newsletter is authorized by this content workflow.
+
+## Verified 10 December 2026 update
+
+Space One / Left Bank, 11 December, was added from official RA event 2603986 and the Left Bank website. AGAVA × Masa Trippin live; doors 21:00; overall clubnight ends 12 December 08:00. Do not present those as the duo's set times. 30 GEL, 18+, ID/passport required, no photo/video. External listing added to official Luma calendar as `calev-tzDjTmWxBLrhk9h`; the calendar is not its host.
+
+TECH 2 - SHOTA x AGAVA (`kHvkMxRwWqA`) was made Public on 10 December. Video by Pxali (@giopxaladze), edited by Nerolikid. Keep old releases in videos archive.
+
+The owner's later authorization permits day-before bilingual Luma calendar newsletters (superseding older email restrictions above). Check native Scheduled and Published history before sending to avoid duplicates. On 10 December at 21:13 the Space One reminder was sent to Everyone (16), native Sent count 17 including host copy. Suphevs reminder is scheduled for 11 December 10:00 and Lumos for 12 December 10:00 Asia/Tbilisi, both Everyone (16). Do not resend those announcements merely because the agent monitor runs. No trailing registration CTA.
