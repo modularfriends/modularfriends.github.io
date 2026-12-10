@@ -10,7 +10,7 @@ class Lifecycle(unittest.TestCase):
   (self.root/'content').mkdir()
   for name in ['index.html','shop.html','content/site-updates.json','content/event-archive.json']:(self.root/name).write_text((self.original/name).read_text())
   module.ROOT=self.root
-  data=module.load('content/site-updates.json');data['events']=data['events'][:1];module.save('content/site-updates.json',data)
+  data=module.load('content/site-updates.json');data['events']=[next(x for x in data['events'] if x['id']=='meetup-2026-12-05')];data['events'][0].update(status='upcoming',completion_confirmed=False);module.save('content/site-updates.json',data)
  def tearDown(self):module.ROOT=self.original;self.temp.cleanup()
  def event(self,**changes):
   data=module.load('content/site-updates.json');data['events'][0].update(changes);module.save('content/site-updates.json',data)
