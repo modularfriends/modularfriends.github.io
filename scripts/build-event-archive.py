@@ -50,7 +50,7 @@ if not gallery or not youtube:
     raise ValueError('Existing gallery / video entry point was not found; refusing to remove it.')
 section = '<section class="chap container editions-compact" id="events"><div class="section-tag"><span>004 / EDITIONS &amp; EVENTS</span><span>NO TWO SETS ALIKE / THE LIVE ARCHIVE</span></div><div class="archive-intro"><p>Live sessions, shared spaces and unrepeatable moments.</p><p>Numbered editions and other gatherings — in Georgia and beyond.</p></div><div class="archive-columns">' + panel(data['editions'],'EDITIONS','editionArchive',gallery) + panel(data['events'],'EVENTS','eventArchive') + '</div>' + youtube + '</section>'
 page = page[:start] + section + page[end:]
-link = '<link rel="stylesheet" href="assets/event-archive.css?v=20261116"/>'
+link = '<link rel="stylesheet" href="assets/event-archive.css?v=20261210-layout"/>'
 if link not in page:
     page = page.replace('</head>', link + '</head>')
 (ROOT / 'index.html').write_text(page)
