@@ -50,3 +50,14 @@ Space One / Left Bank, 11 December, was added from official RA event 2603986 and
 TECH 2 - SHOTA x AGAVA (`kHvkMxRwWqA`) was made Public on 10 December. Video by Pxali (@giopxaladze), edited by Nerolikid. Keep old releases in videos archive.
 
 The owner's later authorization permits day-before bilingual Luma calendar newsletters (superseding older email restrictions above). Check native Scheduled and Published history before sending to avoid duplicates. On 10 December at 21:13 the Space One reminder was sent to Everyone (16), native Sent count 17 including host copy. Suphevs reminder is scheduled for 11 December 10:00 and Lumos for 12 December 10:00 Asia/Tbilisi, both Everyone (16). Do not resend those announcements merely because the agent monitor runs. No trailing registration CTA.
+
+
+## Owner update — 14 December 2026
+
+The owner confirms the December 11 Space One, December 12 Suphevs and December 13 Lumos lives belong in past Events. Render the newest past event as the visible EVENTS feature and all earlier events in descending date order inside Show More. Never duplicate upcoming links in the archive. Keep historical pages/posters/credits. Use concise archive summaries with complete programme on the historical page.
+
+Superseding the old completion approval gate: elapsed confirmed event listings automatically become dated past archive entries when the existing lifecycle task runs. The generator now persists this transition using archive_basis=scheduled_listing_elapsed, without inventing evidence of actual performance. Cancelled/postponed events must be corrected from official updates before that transition. An unconfirmed finish uses a listing cutoff only; do not publish it as a real end time. December 17 Suphevs should follow this same lifecycle.
+
+Shop & Media opens with Tickets, without the large introductory and merch headings. Merchandise is temporarily hidden, retained intact for restoration. Preserve the mf-tickets-first styling and do not expose a blank merch column.
+
+December 17 reminder already native-scheduled on Luma for December 16 at10:00 Asia/Tbilisi, Everyone16; do not duplicate.
