@@ -138,33 +138,52 @@
     }
   ],
   "current_video": {
-    "id": "kHvkMxRwWqA",
-    "title": "TECH 2 - SHOTA x AGAVA",
-    "description": "TECH 2 — sound by SHOTA × AGAVA, video by Pxali, edited by Nerolikid. Watch the full audiovisual work on YouTube.",
+    "id": "SlPrQDh-6bw",
+    "title": "THETA × AGAVA × Masa Trippin — Tention",
+    "description": "The track’s raw character became the starting point for this piece, and its energy drives the visual. Shadows carve the forms into something tense and jagged. Built entirely in TouchDesigner as a real-time system.",
     "visuals": [
       {
-        "name": "Pxali",
-        "url": "https://www.instagram.com/giopxaladze/"
+        "name": "Theta",
+        "url": "https://www.instagram.com/theta_vi/"
       }
     ],
     "sound": [
       {
-        "name": "SHOTA",
-        "url": "https://www.instagram.com/shotik_oo/"
-      },
-      {
         "name": "AGAVA",
         "url": "https://www.instagram.com/levan_shan/"
+      },
+      {
+        "name": "Masa Trippin",
+        "url": "https://www.instagram.com/zamasatrippin/"
       }
     ],
-    "editor": {
-      "name": "Nerolikid",
-      "url": "https://www.instagram.com/nerolikid/"
-    },
-    "published_at": "2026-12-10",
-    "publication_note": "Published from Unlisted to Public in official YouTube Studio on 10 December 2026; verified public watch page. Existing title retained. Video credit spelling Pxali retained from owner-uploaded metadata; official account supplied by owner. Edited by Nerolikid."
+    "published_at": "2026-12-15",
+    "publication_note": "Owner-authorized release made Public in official YouTube Studio on 15 December 2026; title, full supplied artist statement, credits and public watch page verified. Track spelling Tention retained from owner upload."
   },
   "videos": [
+    {
+      "id": "SlPrQDh-6bw",
+      "title": "THETA × AGAVA × Masa Trippin — Tention",
+      "description": "The track’s raw character became the starting point for this piece, and its energy drives the visual. Shadows carve the forms into something tense and jagged. Built entirely in TouchDesigner as a real-time system.",
+      "visuals": [
+        {
+          "name": "Theta",
+          "url": "https://www.instagram.com/theta_vi/"
+        }
+      ],
+      "sound": [
+        {
+          "name": "AGAVA",
+          "url": "https://www.instagram.com/levan_shan/"
+        },
+        {
+          "name": "Masa Trippin",
+          "url": "https://www.instagram.com/zamasatrippin/"
+        }
+      ],
+      "published_at": "2026-12-15",
+      "publication_note": "Owner-authorized release made Public in official YouTube Studio on 15 December 2026; title, full supplied artist statement, credits and public watch page verified. Track spelling Tention retained from owner upload."
+    },
     {
       "id": "kHvkMxRwWqA",
       "title": "TECH 2 - SHOTA x AGAVA",
