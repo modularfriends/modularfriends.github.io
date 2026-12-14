@@ -110,6 +110,31 @@
         "https://www.instagram.com/stories/modular_friends/"
       ],
       "verification_notes": "Verified 10 December against official Left Bank website, RA listing and official MF Story. Event opening and overall clubnight end are not the live set time."
+    },
+    {
+      "id": "suphevs-2026-12-17",
+      "title": "Tete Noise × Shota × AGAVA",
+      "date": "2026-12-17",
+      "starts_at": "2026-12-17T19:00:00+04:00",
+      "ends_at": "2026-12-18T00:00:00+04:00",
+      "end_time_confirmed": false,
+      "date_label": "17 December 2026 | 19:00",
+      "venue": "Suphevs Bar — 64 Dimitri Uznadze Street, Tbilisi",
+      "description": "Tete Noise, Shota and AGAVA play at Suphevs Bar on 17 December, starting at 19:00.",
+      "support": "Tickets at the door — 15 GEL.",
+      "image": "assets/suphevs-2026-12-17.svg",
+      "page": "events/2026-12-17-suphevs.html",
+      "luma": "https://luma.com/modularfriends",
+      "registration_url": "https://www.instagram.com/p/Dg5EULkxYVP/",
+      "registration_label": "OFFICIAL ANNOUNCEMENT",
+      "entry_label": "AT THE DOOR — 15 GEL",
+      "ticket_notice": "Tickets are available at the door.",
+      "category": "LIVE MUSIC / SUPHEVS BAR",
+      "status": "upcoming",
+      "completion_confirmed": false,
+      "artists": "Tete Noise; Shota; AGAVA",
+      "visuals": "",
+      "verification_notes": "Official Instagram caption and owner poster verified14Dec2026. No finish time announced; ends_at is midnight listing expiry only, not verified end time. Confirm completion before archiving. Native Luma bilingual newsletter scheduled16Dec10:00 Asia/Tbilisi, Everyone16; do not duplicate."
     }
   ],
   "current_video": {
