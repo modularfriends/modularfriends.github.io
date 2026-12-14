@@ -41,8 +41,8 @@
       "entry_label": "35 GEL / REGISTRATION WITH LUMOS",
       "ticket_notice": "Registration requires full payment and sending the payment receipt to Lumos.",
       "category": "AMBIENT / MOVEMENT / LIVE MODULAR",
-      "status": "upcoming",
-      "completion_confirmed": false,
+      "status": "archived",
+      "completion_confirmed": true,
       "artists": "Toki & Solo; Tako Megrelishvili; Modular Friends",
       "visuals": "",
       "source_urls": [
@@ -50,7 +50,7 @@
         "https://www.facebook.com/events/1175073465173124",
         "https://www.instagram.com/p/DghGI9-KKR1/"
       ],
-      "verification_notes": "Verified 4 December 2026. Start 16:00 confirmed by Lumos, Georgian copy, Instagram and Facebook event schedule; corrected English introduction typo 17:00. Keep separate from any previously discussed December 12 event.",
+      "verification_notes": "Verified 4 December 2026. Start 16:00 confirmed by Lumos, Georgian copy, Instagram and Facebook event schedule; corrected English introduction typo 17:00. Keep separate from any previously discussed December 12 event. Owner confirmed these recent lives belong in the past archive on 14 December 2026.",
       "luma_event_id": "evt-MRrju35iBjcqIxq"
     },
     {
@@ -72,11 +72,11 @@
       "entry_label": "ADVANCE 10 GEL / AT THE DOOR 15 GEL",
       "ticket_notice": "For advance tickets, message @modular_friends on Instagram. Tickets will also be available at the door.",
       "category": "LIVE MODULAR / VISUAL ART",
-      "status": "upcoming",
-      "completion_confirmed": false,
+      "status": "archived",
+      "completion_confirmed": true,
       "artists": "Masa Trippin; AGAVA; Shota; Spilled Ambiances; Wayward Atom",
       "visuals": "Nitartebi; Liameore",
-      "verification_notes": "23:00 end retained from previous Suphevs event under owner instruction to keep previous conditions. Paid tickets handled directly via official Instagram DM; no online payment workflow.",
+      "verification_notes": "23:00 end retained from previous Suphevs event under owner instruction to keep previous conditions. Paid tickets handled directly via official Instagram DM; no online payment workflow. Owner confirmed these recent lives belong in the past archive on 14 December 2026.",
       "luma_event_id": "evt-NUY7B0Mdz9qofob",
       "ra": "https://ra.co/events/2602243"
     },
@@ -100,8 +100,8 @@
       "entry_label": "30 GEL / 18+",
       "ticket_notice": "Tickets on RA or at the door. RA service fees apply; ticket purchase does not guarantee entry.",
       "category": "LIVE MODULAR / SPACE ONE",
-      "status": "upcoming",
-      "completion_confirmed": false,
+      "status": "archived",
+      "completion_confirmed": true,
       "artists": "AGAVA; Masa Trippin",
       "visuals": "",
       "source_urls": [
@@ -109,7 +109,7 @@
         "https://leftbank.club/",
         "https://www.instagram.com/stories/modular_friends/"
       ],
-      "verification_notes": "Verified 10 December against official Left Bank website, RA listing and official MF Story. Event opening and overall clubnight end are not the live set time."
+      "verification_notes": "Verified 10 December against official Left Bank website, RA listing and official MF Story. Event opening and overall clubnight end are not the live set time. Owner confirmed these recent lives belong in the past archive on 14 December 2026."
     },
     {
       "id": "suphevs-2026-12-17",
