@@ -20,16 +20,23 @@ def replace(page,key,html):
 def build(now=None):
     now=now or datetime.now(timezone.utc)
     data=load('content/site-updates.json'); archive=load('content/event-archive.json')
-    changed=False
+    changed=False; lifecycle_changed=False
     for item in data['events']:
+        # An elapsed listing moves to the date-based archive without waiting for
+        # another manual approval. This does not assert documentary proof of a show.
+        if item['status']=='upcoming' and datetime.fromisoformat(item['ends_at'])<=now:
+            item['status']='archived'
+            item['archive_basis']='scheduled_listing_elapsed'
+            lifecycle_changed=True
         if item['status']=='archived':
-            if not item.get('completion_confirmed') or datetime.fromisoformat(item['ends_at'])>now:
-                raise ValueError('Archiving requires confirmed completion and an elapsed end time')
+            if (not item.get('completion_confirmed') and item.get('archive_basis')!='scheduled_listing_elapsed') or datetime.fromisoformat(item['ends_at'])>now:
+                raise ValueError('Archiving requires completion confirmation or an elapsed listing, and cannot precede its cutoff')
             sources=[{'label':label,'url':item[key]} for label,key in [('Event details','page'),('Luma','luma'),('Resident Advisor','ra'),('Registration','registration_url')] if item.get(key)]
-            record=dict(id=item['id'],title=item['title'],date=item['date'],date_label=item['date_label'],venue=item['venue'],artists=item.get('artists',''),visuals=item.get('visuals',''),description=item.get('description_full_en',item['description'])+' '+item['support'],image=item['image'],image_kind='Original event poster',sources=sources,verification_notes='Completion confirmed from official event sources.',media_folder=item.get('media_folder',''))
+            record=dict(id=item['id'],title=item['title'],date=item['date'],date_label=item['date_label'],venue=item['venue'],artists=item.get('artists',''),visuals=item.get('visuals',''),description=item['description']+' '+item['support'],description_full_en=item.get('description_full_en',item['description']),image=item['image'],image_kind='Original event poster',sources=sources,verification_notes=item.get('verification_notes',''),archive_basis=item.get('archive_basis','completion_confirmed'),media_folder=item.get('media_folder',''))
             existing=next((i for i,x in enumerate(archive['events']) if x['id']==item['id']),None)
             if existing is None: archive['events'].append(record);changed=True
             # Preserve all subsequently supplied historical media/credits.
+    if lifecycle_changed: save('content/site-updates.json',data)
     if changed:
         archive['events'].sort(key=lambda x:x.get('date') or '',reverse=True);archive['updated']=now.date().isoformat();save('content/event-archive.json',archive)
     upcoming=sorted((x for x in data['events'] if x['status']=='upcoming' and datetime.fromisoformat(x['ends_at'])>now),key=lambda x:x['starts_at'])
@@ -64,3 +71,4 @@ def build(now=None):
     latest='<div class="mf-latest-videos" id="latest-video">'+''.join(f'<figure class="mf-latest-video"><figcaption>NEW VIDEO / OUT NOW</figcaption>{embed(video)}<h4>{e(video["title"])}</h4><p>Visuals: {links(video["visuals"])}<br/>Sound: {links(video["sound"])}</p><a class="mf-youtube-link" href="https://www.youtube.com/watch?v={e(video["id"])}">WATCH ON YOUTUBE ↗</a></figure>' for video in history[:2])+f'</div><ul class="mf-previous-videos">{videos}</ul>'
     page=replace((ROOT/'shop.html').read_text(),'TICKETS',ticket);page=replace(page,'VIDEO',latest);(ROOT/'shop.html').write_text(page)
 if __name__=='__main__': build()
+
