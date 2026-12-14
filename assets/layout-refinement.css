@@ -30,3 +30,15 @@ h1,h2,h3{overflow-wrap:normal;word-break:normal;hyphens:none}
 
 /* Slightly tighter hero title, with distinct letterforms. */
 .hero h1{letter-spacing:-.025em!important}
+
+
+/* Shared mobile navigation: persistent header, collapsible dropdown on every page. */
+header.top .menu-toggle{display:none}
+@media(max-width:770px){
+ header.top{min-height:64px;align-items:center!important;flex-wrap:nowrap!important}
+ header.top .brand{max-width:calc(100% - 90px);font-size:9px}
+ header.top .menu-toggle{display:block;flex:none;min-height:44px;min-width:74px;background:transparent;color:inherit;border:1px solid #777;padding:10px 13px;font:700 10px Helvetica,Arial,sans-serif;letter-spacing:.1em;cursor:pointer}
+ header.top nav{display:none!important;position:absolute;top:100%;left:0;right:0;width:100%;max-width:none!important;margin:0!important;background:#101010;border-bottom:1px solid #494949;padding:12px 18px 20px;max-height:calc(100svh - 64px);overflow-y:auto;overscroll-behavior:contain}
+ header.top nav.is-open{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px!important}
+ header.top nav a{font-size:11px!important;padding:13px 0;border-bottom:1px solid #333;min-height:44px;white-space:normal}
+}
