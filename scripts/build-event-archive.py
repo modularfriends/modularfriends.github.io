@@ -6,6 +6,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 data = json.loads((ROOT / 'content/event-archive.json').read_text())
+# Always sort both panels independently, even when source records are reordered.
+for key in ('editions','events'):
+    data[key].sort(key=lambda item:item.get('date') or '', reverse=True)
 page = (ROOT / 'index.html').read_text()
 e = lambda text: escape(str(text or ''), quote=True)
 
@@ -49,3 +52,4 @@ if link not in page:
     page = page.replace('</head>', link + '</head>')
 (ROOT / 'index.html').write_text(page)
 print(f"Built {len(data['editions'])} editions and {len(data['events'])} events")
+
