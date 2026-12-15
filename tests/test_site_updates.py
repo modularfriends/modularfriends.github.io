@@ -10,6 +10,7 @@ class Lifecycle(unittest.TestCase):
   (self.root/'content').mkdir()
   for name in ['index.html','shop.html','content/site-updates.json','content/event-archive.json']:(self.root/name).write_text((self.original/name).read_text())
   module.ROOT=self.root
+  archive=module.load('content/event-archive.json');archive['events']=[];module.save('content/event-archive.json',archive)
   data=module.load('content/site-updates.json');data['events']=[next(x for x in data['events'] if x['id']=='meetup-2026-12-05')];data['events'][0].update(status='upcoming',completion_confirmed=False);module.save('content/site-updates.json',data)
  def tearDown(self):module.ROOT=self.original;self.temp.cleanup()
  def event(self,**changes):
@@ -31,5 +32,16 @@ class Lifecycle(unittest.TestCase):
   data=module.load('content/site-updates.json');self.assertEqual([x['id'] for x in data['videos']],['abcdefghijk']+previous_ids);self.assertIn('watch?v=pX8Eu15SmY8',(self.root/'shop.html').read_text())
  def test_paid_external_event_keeps_correct_registration(self):
   data=module.load('content/site-updates.json');original=json.loads((self.original/'content/site-updates.json').read_text());paid=next(x for x in original['events'] if x['id']=='lumos-2026-12-13');data['events'].append(paid);module.save('content/site-updates.json',data)
+  paid['status']='upcoming';module.save('content/site-updates.json',data)
   module.build(datetime.fromisoformat('2026-12-06T10:00:00+04:00'));page=(self.root/'shop.html').read_text();region=page.split('<!-- MF:TICKETS:START -->')[1].split('<!-- MF:TICKETS:END -->')[0];self.assertIn('REGISTER WITH LUMOS',region);self.assertIn('35 GEL',region);self.assertNotIn('FREE REGISTRATION',region);self.assertNotIn('VOLUNTARY DONATIONS',region);self.assertIn(paid['registration_url'],region)
+ def test_pinned_news_leads_and_survives_event_expiry(self):
+  module.build(datetime.fromisoformat('2026-12-05T20:00:00+04:00'))
+  page=(self.root/'index.html').read_text().split('<!-- MF:UPCOMING:START -->')[1].split('<!-- MF:UPCOMING:END -->')[0]
+  self.assertLess(page.index('id="vol-1-pin"'),page.index('data-event-end='))
+  module.build(datetime.fromisoformat('2026-12-06T10:00:00+04:00'))
+  page=(self.root/'index.html').read_text().split('<!-- MF:UPCOMING:START -->')[1].split('<!-- MF:UPCOMING:END -->')[0]
+  self.assertEqual(page.count('id="vol-1-pin"'),1)
+  self.assertIn('data-news-pin="true"',page)
+  self.assertNotIn('data-event-end=',page)
 if __name__=='__main__':unittest.main()
+
