@@ -308,5 +308,36 @@
       "published_at": "2026-11-27",
       "publication_note": "Public publication date verified in YouTube Studio."
     }
-  ]
+  ],
+  "pinned_news": {
+    "id": "vol-1-pin",
+    "title": "Modular Friends Vol. 1",
+    "page": "/vol-1/",
+    "image": "/vol-1/cover.jpg",
+    "image_alt": "Modular Friends Vol. 1 — artwork by Yoyo",
+    "label": "FIRST OFFICIAL RELEASE / MODULAR FRIENDS RECORDS",
+    "description": "Ten live recordings from Tbilisi. Coming soon to digital platforms.",
+    "artists": "AGAVA × Masa Trippin × NEROLIKID × SHOTA × Spilled Ambiences × Wayward Atom",
+    "mastering": "Spilled Ambiences",
+    "artwork": [
+      {
+        "name": "Yoyo · @yomindland",
+        "url": "https://www.instagram.com/yomindland/"
+      },
+      {
+        "name": "@y_oyoyoyoy_o",
+        "url": "https://www.instagram.com/y_oyoyoyoy_o/"
+      }
+    ],
+    "actions": [
+      {
+        "label": "TRACKLIST & CREDITS",
+        "url": "/vol-1/"
+      },
+      {
+        "label": "WATCH TEASER",
+        "url": "https://youtube.com/shorts/E_KkBqDnU1s"
+      }
+    ]
+  }
 }
