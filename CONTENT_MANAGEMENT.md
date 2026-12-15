@@ -61,3 +61,13 @@ Superseding the old completion approval gate: elapsed confirmed event listings a
 Shop & Media opens with Tickets, without the large introductory and merch headings. Merchandise is temporarily hidden, retained intact for restoration. Preserve the mf-tickets-first styling and do not expose a blank merch column.
 
 December 17 reminder already native-scheduled on Luma for December 16 at10:00 Asia/Tbilisi, Everyone16; do not duplicate.
+
+## Social publishing correction — 15 December 2026 (owner instruction)
+
+This supersedes prior unchanged-repost permission. A Reel exceeding 1000 views/reach is SOURCE MATERIAL only. Never schedule the identical previously published file. Produce a substantially new edit: different opening hook, selected moments, shot order and pacing, and a clear website CTA. Merely changing caption, cover, crop, speed or colour is insufficient. Preserve honest credits and original sound attribution. Archive footage must remain dated as archive.
+
+Both release-campaign Work and community/Trial Work MUST read the live Buffer queue AND Metricool brand 7668005 queue before every scheduling batch. Re-fetch immediately before saving. Album release posts have priority; do not modify another Work's posts or public release claims. No unrelated regular feed posts on the same local date. Do not insert Trials on release-campaign dates; use free dates. Two Trials/day is a target only when two new edits exist and no collision exists. Never promise 1000 views.
+
+On 15 December nine unchanged future Trials (16–20 December) were moved from Buffer Queue to Drafts, reversibly. Buffer now retains only the new Theta regular Reel on 16 December at10:00. Existing duplicate drafts MUST NOT be promoted. Automation_8eaba2a4463c8191bfec11e223790bb3 is paused pending genuine new edits and queue review. Already published originals were not deleted.
+
+Verified Metricool release reservations on 15 December: Dec21 carousel21:00; Dec24 Massive Reel21:00 +Stories11:00/22:00; Dec27 Plates Reel21:00 +Story11:00; Dec29 Tech2 Reel21:00 +Story11:00; Dec31 Nature2 Reel21:00 +Stories11:00/22:00. Preserve these; drafts are not scheduled publications. Dates may change in release Work; live queues override this snapshot. Album claims remain Coming soon until distribution is verified.
