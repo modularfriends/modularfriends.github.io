@@ -14,6 +14,12 @@ ROOT = Path(__file__).resolve().parents[1]
 RADIO = ROOT / 'radio'
 FOLDER = '1U9dLhBoj3UwKXGvL6SrDRJlKNa8NfhYS'
 
+# Owner-approved additional sources; retain their original Drive location.
+EXTRA_SOURCES = [
+    {'id': '1hyU52z00HCFPVfZtguBgqMsCZBJ8bJ-o', 'path': 'AGAVA x MASA TRIPPIN - PLANTLOVERS REC SESSION 2 track 1.wav'},
+    {'id': '1zrOUz4dR7eTsZrDmShuoKt-gQyiRjqNr', 'path': 'AGAVA x MASA TRIPPIN - PLANTLOVERS REC SESSION 2 track 2.wav'},
+]
+
 def canonical_artist_name(text):
     return re.sub(r"\bneroli\s*kid\b", "Nerolikid", text, flags=re.I)
 
@@ -49,7 +55,7 @@ def sync(entries=None):
     media = RADIO / 'media'; media.mkdir(exist_ok=True)
     if entries is None:
         entries = gdown.download_folder(id=FOLDER, skip_download=True, quiet=True, use_cookies=False, timeout=45)
-        entries = [{'id': f.id, 'path': f.path} for f in entries]
+        entries = [{'id': f.id, 'path': f.path} for f in entries] + EXTRA_SOURCES
     candidates = [f for f in entries if Path(f['path']).suffix.lower() in {'.mp3','.wav'}]
     if not candidates:
         raise RuntimeError('No public audio found; preserving the published playlist.')
