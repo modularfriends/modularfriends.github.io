@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/sync-radio.py'
+      - 'radio/exclusions.json'
       - '.github/workflows/radio-sync.yml'
 permissions:
   contents: write
@@ -16,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   sync:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -28,8 +29,10 @@ jobs:
       - name: Install audio tools
         run: |
           python -m pip install gdown==6.5.1
-          sudo apt-get update -qq
-          sudo apt-get install -y ffmpeg
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg
+          fi
       - name: Sync public Drive audio incrementally
         run: python scripts/sync-radio.py
       - name: Commit verified audio and playlist
