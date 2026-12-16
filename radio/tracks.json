@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-25T09:43:45.754129+00:00",
+  "updatedAt": "2026-12-16T00:19:56.779078+00:00",
   "tracks": [
     {
       "id": "11PXFJx4-AGdE5oKmFuzSXbx64NV5usQ_",
@@ -212,6 +212,13 @@
       "duration": 104.0
     },
     {
+      "id": "1hyU52z00HCFPVfZtguBgqMsCZBJ8bJ-o",
+      "artist": "AGAVA × MASA TRIPPIN",
+      "title": "PLANTLOVERS REC SESSION 2 track 1",
+      "src": "media/1hyU52z00HCFPVfZtguBgqMsCZBJ8bJ-o.mp3",
+      "duration": 352.0
+    },
+    {
       "id": "1jAa272ABSsqk93dxOqXRATgSG3bhgObq",
       "artist": "MASA TRIPPIN × AGAVA",
       "title": "REC SESSION 2",
@@ -294,6 +301,13 @@
       "title": "Nature Edition 2 · Track 03",
       "src": "media/1z_yC-GccYwRRm62HuNblAOWxiVEK15F1.mp3",
       "duration": 397.06
+    },
+    {
+      "id": "1zrOUz4dR7eTsZrDmShuoKt-gQyiRjqNr",
+      "artist": "AGAVA × MASA TRIPPIN",
+      "title": "PLANTLOVERS REC SESSION 2 track 2",
+      "src": "media/1zrOUz4dR7eTsZrDmShuoKt-gQyiRjqNr.mp3",
+      "duration": 152.76
     }
   ]
 }
