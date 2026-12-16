@@ -140,7 +140,7 @@
   ],
   "current_video": {
     "id": "SlPrQDh-6bw",
-    "title": "THETA × AGAVA × Masa Trippin — Tention",
+    "title": "AGAVA × Masa Trippin — Tension | Visuals by Theta",
     "description": "The track’s raw character became the starting point for this piece, and its energy drives the visual. Shadows carve the forms into something tense and jagged. Built entirely in TouchDesigner as a real-time system.",
     "visuals": [
       {
@@ -159,12 +159,20 @@
       }
     ],
     "published_at": "2026-12-15",
-    "publication_note": "Owner-authorized release made Public in official YouTube Studio on 15 December 2026; title, full supplied artist statement, credits and public watch page verified. Track spelling Tention retained from owner upload."
+    "publication_note": "Owner-authorized release made Public in official YouTube Studio on 15 December 2026; title, full supplied artist statement, credits and public watch page verified. Track spelling Tention retained from owner upload.",
+    "album_track": {
+      "album": "Modular Friends Vol. 1",
+      "number": 9,
+      "title": "Tension",
+      "page": "https://modularfriends.github.io/vol-1/",
+      "streaming_urls": {},
+      "status": "coming_soon"
+    }
   },
   "videos": [
     {
       "id": "SlPrQDh-6bw",
-      "title": "THETA × AGAVA × Masa Trippin — Tention",
+      "title": "AGAVA × Masa Trippin — Tension | Visuals by Theta",
       "description": "The track’s raw character became the starting point for this piece, and its energy drives the visual. Shadows carve the forms into something tense and jagged. Built entirely in TouchDesigner as a real-time system.",
       "visuals": [
         {
@@ -183,11 +191,19 @@
         }
       ],
       "published_at": "2026-12-15",
-      "publication_note": "Owner-authorized release made Public in official YouTube Studio on 15 December 2026; title, full supplied artist statement, credits and public watch page verified. Track spelling Tention retained from owner upload."
+      "publication_note": "Owner-authorized release made Public in official YouTube Studio on 15 December 2026; title, full supplied artist statement, credits and public watch page verified. Track spelling Tention retained from owner upload.",
+      "album_track": {
+        "album": "Modular Friends Vol. 1",
+        "number": 9,
+        "title": "Tension",
+        "page": "https://modularfriends.github.io/vol-1/",
+        "streaming_urls": {},
+        "status": "coming_soon"
+      }
     },
     {
       "id": "kHvkMxRwWqA",
-      "title": "TECH 2 - SHOTA x AGAVA",
+      "title": "SHOTA × AGAVA — Tech 2 | Video by Pxali",
       "description": "TECH 2 — sound by SHOTA × AGAVA, video by Pxali, edited by Nerolikid. Watch the full audiovisual work on YouTube.",
       "visuals": [
         {
@@ -210,7 +226,15 @@
         "url": "https://www.instagram.com/nerolikid/"
       },
       "published_at": "2026-12-10",
-      "publication_note": "Published from Unlisted to Public in official YouTube Studio on 10 December 2026; verified public watch page. Existing title retained. Video credit spelling Pxali retained from owner-uploaded metadata; official account supplied by owner. Edited by Nerolikid."
+      "publication_note": "Published from Unlisted to Public in official YouTube Studio on 10 December 2026; verified public watch page. Existing title retained. Video credit spelling Pxali retained from owner-uploaded metadata; official account supplied by owner. Edited by Nerolikid.",
+      "album_track": {
+        "album": "Modular Friends Vol. 1",
+        "number": 7,
+        "title": "Tech 2",
+        "page": "https://modularfriends.github.io/vol-1/",
+        "streaming_urls": {},
+        "status": "coming_soon"
+      }
     },
     {
       "id": "xX-naXUypto",
@@ -241,7 +265,7 @@
     },
     {
       "id": "6tXutlr-kkI",
-      "title": "MANIPURA — NEROLIKID × AGAVA | Modular and Pedalboard — Home Session",
+      "title": "NEROLIKID × AGAVA — Pedalboard | Visuals by MANIPURA",
       "description": "An audiovisual work by MANIPURA, with sound by NEROLIKID × AGAVA from Modular and Pedalboard — Home Session. Watch the new work on YouTube.",
       "visuals": [
         {
@@ -260,12 +284,20 @@
         }
       ],
       "published_at": "2026-12-01T12:24:32+00:00",
-      "publication_note": "Public title, publication timestamp, artist roles and links verified against the official Modular Friends YouTube channel Atom feed on 1 December 2026."
+      "publication_note": "Public title, publication timestamp, artist roles and links verified against the official Modular Friends YouTube channel Atom feed on 1 December 2026.",
+      "album_track": {
+        "album": "Modular Friends Vol. 1",
+        "number": 3,
+        "title": "Pedalboard",
+        "page": "https://modularfriends.github.io/vol-1/",
+        "streaming_urls": {},
+        "status": "coming_soon"
+      }
     },
     {
       "id": "BZQxzQMkiJQ",
-      "title": "LIAMEORE — Masa Trippin × AGAVA | Rec Session 2, Track 2",
-      "description": "LIAMEORE’s visuals meet Rec Session 2, Track 2 by Masa Trippin and AGAVA. Watch the new audiovisual work on YouTube.",
+      "title": "AGAVA × Masa Trippin — Playful | Visuals by LIAMEORE",
+      "description": "Playful — an audiovisual collaboration with visuals by LIAMEORE and sound by AGAVA × Masa Trippin. Original session label: Rec Session 2, Track 2.",
       "visuals": [
         {
           "name": "LIAMEORE",
@@ -283,7 +315,15 @@
         }
       ],
       "published_at": "2026-11-30",
-      "publication_note": "Published and verified on the public YouTube watch page on 30 November 2026 (Asia/Tbilisi)."
+      "publication_note": "Published and verified on the public YouTube watch page on 30 November 2026 (Asia/Tbilisi).",
+      "album_track": {
+        "album": "Modular Friends Vol. 1",
+        "number": 6,
+        "title": "Playful",
+        "page": "https://modularfriends.github.io/vol-1/",
+        "streaming_urls": {},
+        "status": "coming_soon"
+      }
     },
     {
       "id": "pX8Eu15SmY8",
