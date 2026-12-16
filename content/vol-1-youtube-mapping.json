@@ -1,0 +1,110 @@
+{
+  "updated": "2026-12-16",
+  "source_review": "libfile_c6f6ea0377f48191a1997b7fd71c61a8:v2",
+  "naming_authority": "Approved back-cover titles as recorded in release review; CD Baby metadata untouched.",
+  "method": "Compared mono2000Hz waveforms at3separate6second windows using normalized FFT cross-correlation. Coherent offset across windows plus matching source metadata identifies recordings; mastering/compression changes correlation. File duration or artist names alone not proof.",
+  "canonical_tracks": [
+    "Massive",
+    "Spaceone/Leftbank",
+    "Pedalboard",
+    "Nature Edition 1",
+    "Plates",
+    "Playful",
+    "Tech 2",
+    "Absea/Batumi",
+    "Tension",
+    "Nature Edition 2"
+  ],
+  "matches": [
+    {
+      "track": 3,
+      "title": "Pedalboard",
+      "id": "6tXutlr-kkI",
+      "youtube_title": "NEROLIKID × AGAVA — Pedalboard | Visuals by MANIPURA",
+      "kind": "shorter_visual_version",
+      "corr": [
+        0.85826,
+        0.86468,
+        0.86059
+      ],
+      "offset": -0.07,
+      "url": "https://www.youtube.com/watch?v=6tXutlr-kkI",
+      "youtube_save_verified": true
+    },
+    {
+      "track": 4,
+      "title": "Nature Edition 1",
+      "id": "DyUe8lXNcnw",
+      "youtube_title": "Spilled Ambiences × AGAVA × Wayward Atom — Nature Edition 1 | Live excerpt",
+      "kind": "excerpt",
+      "corr": [
+        0.98965,
+        0.98577,
+        0.98316
+      ],
+      "offset": 203.743,
+      "source_note": "Compared against approved original source alternate 1IsrZ5fgHK0pyIETMIc-Kan8FV6FzeiEo; full master exceeds connector268MB limit, review records0.5s length trim. Not byte-identical master proof.",
+      "url": "https://www.youtube.com/watch?v=DyUe8lXNcnw",
+      "youtube_save_verified": true
+    },
+    {
+      "track": 6,
+      "title": "Playful",
+      "id": "BZQxzQMkiJQ",
+      "youtube_title": "AGAVA × Masa Trippin — Playful | Visuals by LIAMEORE",
+      "kind": "same_recording_visual_version",
+      "corr": [
+        0.67039,
+        0.67057,
+        0.67231
+      ],
+      "offset": 0.15,
+      "url": "https://www.youtube.com/watch?v=BZQxzQMkiJQ",
+      "youtube_save_verified": true
+    },
+    {
+      "track": 7,
+      "title": "Tech 2",
+      "id": "kHvkMxRwWqA",
+      "youtube_title": "SHOTA × AGAVA — Tech 2 | Video by Pxali",
+      "kind": "same_recording_visual_version",
+      "corr": [
+        0.72256,
+        0.70019,
+        0.69063
+      ],
+      "offset": -1.035,
+      "url": "https://www.youtube.com/watch?v=kHvkMxRwWqA",
+      "youtube_save_verified": true
+    },
+    {
+      "track": 9,
+      "title": "Tension",
+      "id": "SlPrQDh-6bw",
+      "youtube_title": "AGAVA × Masa Trippin — Tension | Visuals by Theta",
+      "kind": "same_recording_visual_version",
+      "corr": [
+        0.77503,
+        0.74707,
+        0.68386
+      ],
+      "offset": 0.08,
+      "url": "https://www.youtube.com/watch?v=SlPrQDh-6bw",
+      "youtube_save_verified": true
+    }
+  ],
+  "reviewed_unmatched_videos": [
+    "7Ufnum37wno",
+    "aZOl_nklu1E",
+    "pX8Eu15SmY8",
+    "ulGsMSFZBcw"
+  ],
+  "unmatched_note": "No coherent recording match established in sampled windows; keep existing identities. No full-track match established for01,02,05,08,10. Album teaser E_KkBqDnU1s already labels01,05,07,10 excerpts.",
+  "release_links": {
+    "landing": "https://modularfriends.github.io/vol-1/",
+    "spotify": null,
+    "apple_music": null,
+    "youtube_music": null
+  },
+  "policy": "Do not claim available on all platforms before each is verified live. Preserve all visual/video/editor credits. Add real album/trackURLs when verified. Gmail/CD Babyemail monitoring disabled; existingSpotifywatch6b212a155c388191866cd4dc15706b75retained."
+}
