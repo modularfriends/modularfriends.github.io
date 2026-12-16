@@ -1,0 +1,230 @@
+{
+  "updated": "2026-12-16",
+  "reason": "Owner requested release-recording exclusivity: first add two new recordings, then remove identical Vol.1 recordings from radio. Drive originals retained.",
+  "excluded_drive_ids": [
+    "13FDl0CLJ8aqrPq40IWyqu1eS8bCTpBt_",
+    "13WO4cK7Cl7eBdfVGD15j55-dFulwPVyL",
+    "16INYgOnkZu1WPMwiDpfXZNPnCvqQLlzp",
+    "1DxOKQndiiu5F4n1WFFbR53XnF6mcsx1y",
+    "1FZRLHOwnWJ7P8mvX6-Ih047E-frerVuQ",
+    "1GNU5J_lT-Z6VjHy9LzIW3Tahq_bvmtB7",
+    "1IcEABnECrgdpSt-Q4Hk-V19WxeW-uUt7",
+    "1sCQj8_6O6MY7iwTeyJo2R9S7oEHiuNQ2"
+  ],
+  "tracks": [
+    {
+      "id": "13FDl0CLJ8aqrPq40IWyqu1eS8bCTpBt_",
+      "radio_title": "Nature Edition 2 · Track 10",
+      "album_track": "Nature Edition 2",
+      "comparison": {
+        "album_track": "10",
+        "windows": [
+          {
+            "score": 0.99997,
+            "offset": 0.0
+          },
+          {
+            "score": 0.99995,
+            "offset": 0.0
+          },
+          {
+            "score": 0.99995,
+            "offset": 0.0
+          }
+        ],
+        "min_score": 0.99995
+      }
+    },
+    {
+      "id": "13WO4cK7Cl7eBdfVGD15j55-dFulwPVyL",
+      "radio_title": "REC SESSION 2 - track 2",
+      "album_track": "Playful",
+      "comparison": {
+        "album_track": "06",
+        "windows": [
+          {
+            "score": 1.0,
+            "offset": 0.0
+          },
+          {
+            "score": 0.99999,
+            "offset": 0.0
+          },
+          {
+            "score": 0.99999,
+            "offset": 0.0
+          }
+        ],
+        "min_score": 0.99999
+      }
+    },
+    {
+      "id": "16INYgOnkZu1WPMwiDpfXZNPnCvqQLlzp",
+      "radio_title": "Tention",
+      "album_track": "Tension",
+      "comparison": {
+        "album_track": "09",
+        "windows": [
+          {
+            "score": 0.99992,
+            "offset": 0.0
+          },
+          {
+            "score": 0.99996,
+            "offset": 0.0
+          },
+          {
+            "score": 0.99995,
+            "offset": 0.0
+          }
+        ],
+        "min_score": 0.99992
+      }
+    },
+    {
+      "id": "1DxOKQndiiu5F4n1WFFbR53XnF6mcsx1y",
+      "radio_title": "PEDALBOARD",
+      "album_track": "Pedalboard",
+      "comparison": {
+        "album_track": "03",
+        "windows": [
+          {
+            "score": 0.88828,
+            "offset": -0.002
+          },
+          {
+            "score": 0.86758,
+            "offset": 0.0
+          },
+          {
+            "score": 0.85251,
+            "offset": 0.0
+          }
+        ],
+        "min_score": 0.85251
+      }
+    },
+    {
+      "id": "1FZRLHOwnWJ7P8mvX6-Ih047E-frerVuQ",
+      "radio_title": "REC SESSION 1",
+      "album_track": "Tech 2",
+      "comparison": {
+        "album_track": "07",
+        "windows": [
+          {
+            "score": 0.99997,
+            "offset": 0.0
+          },
+          {
+            "score": 0.99996,
+            "offset": 0.0
+          },
+          {
+            "score": 0.99999,
+            "offset": 0.0
+          }
+        ],
+        "min_score": 0.99996
+      }
+    },
+    {
+      "id": "1GNU5J_lT-Z6VjHy9LzIW3Tahq_bvmtB7",
+      "radio_title": "NATURE ADDITION 1 - track 1",
+      "album_track": "Nature Edition 1",
+      "comparison": {
+        "album_track": "04",
+        "windows": [
+          {
+            "score": 0.99416,
+            "offset": 0.008
+          },
+          {
+            "score": 0.99603,
+            "offset": 0.008
+          },
+          {
+            "score": 0.99449,
+            "offset": 0.008
+          }
+        ],
+        "min_score": 0.99416
+      }
+    },
+    {
+      "id": "1IcEABnECrgdpSt-Q4Hk-V19WxeW-uUt7",
+      "radio_title": "MASIVE",
+      "album_track": "Massive",
+      "comparison": {
+        "album_track": "01",
+        "windows": [
+          {
+            "second": 20,
+            "score": 0.91407,
+            "offset": 0.0
+          },
+          {
+            "second": 65,
+            "score": 0.93198,
+            "offset": 0.0
+          },
+          {
+            "second": 110,
+            "score": 0.93223,
+            "offset": 0.0
+          },
+          {
+            "second": 155,
+            "score": 0.91156,
+            "offset": 0.0
+          },
+          {
+            "second": 200,
+            "score": 0.90839,
+            "offset": 0.0
+          },
+          {
+            "second": 240,
+            "score": 0.88019,
+            "offset": 0.0
+          }
+        ],
+        "master_source": "1HLGdJ4MSz6rUScy7IRpms7O6lKTWyi54"
+      }
+    },
+    {
+      "id": "1sCQj8_6O6MY7iwTeyJo2R9S7oEHiuNQ2",
+      "radio_title": "plaitssssss 3",
+      "album_track": "Plates",
+      "comparison": {
+        "album_track": "05",
+        "windows": [
+          {
+            "score": 1.0,
+            "offset": 0.0
+          },
+          {
+            "score": 1.0,
+            "offset": 0.0
+          },
+          {
+            "score": 1.0,
+            "offset": 0.0
+          }
+        ],
+        "min_score": 1.0
+      }
+    }
+  ],
+  "added_sources": [
+    "1hyU52z00HCFPVfZtguBgqMsCZBJ8bJ-o",
+    "1zrOUz4dR7eTsZrDmShuoKt-gQyiRjqNr"
+  ],
+  "addition_verified_before_removal": true,
+  "public_addition_count": 44,
+  "method": "Normalized audio waveform correlation at separated time windows with coherent offsets; names/durations alone not used. Massive additionally checked directly against approved MASTER at six12second windows,0.88–0.93 correlations,zerooffset. Other alternate-source comparisons corroborate underlying recordings despite mastering/format differences.",
+  "unmatched_album_tracks": [
+    "Spaceone/Leftbank",
+    "Absea/Batumi"
+  ],
+  "new_recordings_match_release": false
+}
