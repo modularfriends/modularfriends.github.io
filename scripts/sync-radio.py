@@ -56,7 +56,9 @@ def sync(entries=None):
     if entries is None:
         entries = gdown.download_folder(id=FOLDER, skip_download=True, quiet=True, use_cookies=False, timeout=45)
         entries = [{'id': f.id, 'path': f.path} for f in entries] + EXTRA_SOURCES
-    candidates = [f for f in entries if Path(f['path']).suffix.lower() in {'.mp3','.wav'}]
+    exclusions = json.loads((RADIO / 'exclusions.json').read_text())
+    excluded_ids = set(exclusions['excluded_drive_ids'])
+    candidates = [f for f in entries if Path(f['path']).suffix.lower() in {'.mp3','.wav'} and f['id'] not in excluded_ids]
     if not candidates:
         raise RuntimeError('No public audio found; preserving the published playlist.')
     seen = set(); tracks = []; errors = []
