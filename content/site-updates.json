@@ -378,6 +378,20 @@
         "label": "WATCH TEASER",
         "url": "https://youtube.com/shorts/E_KkBqDnU1s"
       }
+    ],
+    "images": [
+      {
+        "src": "/vol-1/cover.jpg",
+        "alt": "Modular Friends Vol. 1 — front cover, artwork by Yoyo",
+        "width": 1200,
+        "height": 1200
+      },
+      {
+        "src": "/vol-1/back.png",
+        "alt": "Modular Friends Vol. 1 — original back cover with ten-track listing, artwork by Yoyo",
+        "width": 3010,
+        "height": 3010
+      }
     ]
   }
 }

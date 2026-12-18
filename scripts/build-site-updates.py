@@ -17,6 +17,15 @@ def replace(page,key,html):
     if count!=1: raise ValueError(f'Expected one {key} region, found {count}')
     return page
 
+
+def cover_gallery(pinned):
+    images=pinned.get('images',[])
+    if len(images)<2:
+        return f'<figure class="random-fridays-poster"><a href="{e(pinned["page"])}"><img src="{e(pinned["image"])}" alt="{e(pinned["image_alt"])}" width="1200" height="1200" loading="lazy"/></a></figure>'
+    slides=''.join(f'<a class="mf-cover-slide" href="{e(img["src"])}" target="_blank" rel="noopener noreferrer" aria-label="Enlarge { "front cover" if i==0 else "back cover and tracklist" }"><img src="{e(img["src"])}" alt="{e(img["alt"])}" width="{int(img["width"])}" height="{int(img["height"])}" loading="lazy"/></a>' for i,img in enumerate(images))
+    dots=''.join(f'<button type="button" data-cover-index="{i}" aria-label="Show { "front" if i==0 else "back" } cover" aria-pressed="{str(i==0).lower()}"><span></span></button>' for i in range(len(images)))
+    return f'<figure class="random-fridays-poster mf-cover-carousel" aria-label="{e(pinned["title"])} artwork" aria-roledescription="carousel"><div class="mf-cover-track" tabindex="0" aria-label="Album covers — scroll or use arrow keys">{slides}</div><figcaption class="mf-cover-controls" hidden><button type="button" data-cover-step="-1" aria-label="Previous cover">←</button><span class="mf-cover-dots">{dots}</span><span class="mf-cover-status" aria-live="polite">FRONT / 1 OF {len(images)}</span><button type="button" data-cover-step="1" aria-label="Next cover">→</button></figcaption></figure>'
+
 def build(now=None):
     now=now or datetime.now(timezone.utc)
     data=load('content/site-updates.json'); archive=load('content/event-archive.json')
@@ -57,7 +66,7 @@ def build(now=None):
     if pinned:
         artwork=' / '.join(f'<a href="{e(x["url"])}">{e(x["name"])} ↗</a>' for x in pinned['artwork'])
         actions=''.join(f'<a href="{e(x["url"])}">{e(x["label"])} ↗</a>' for x in pinned['actions'])
-        pinned_card=f'<article id="{e(pinned["id"])}" class="upcoming-event-layout mf-pinned-news" data-news-pin="true"><figure class="random-fridays-poster"><a href="{e(pinned["page"])}"><img src="{e(pinned["image"])}" alt="{e(pinned["image_alt"])}" width="1200" height="1200" loading="lazy"/></a></figure><div class="upcoming-card"><small>{e(pinned["label"])}</small><h3><a href="{e(pinned["page"])}">{e(pinned["title"])}</a></h3><p>{e(pinned["description"])}</p><p>{e(pinned["artists"])}</p><p>Mastered by {e(pinned["mastering"])}<br/>Artwork by {artwork}</p><div class="upcoming-links">{actions}</div></div></article>'
+        pinned_card=f'<article id="{e(pinned["id"])}" class="upcoming-event-layout mf-pinned-news" data-news-pin="true">{cover_gallery(pinned)}<div class="upcoming-card"><small>{e(pinned["label"])}</small><h3><a href="{e(pinned["page"])}">{e(pinned["title"])}</a></h3><p>{e(pinned["description"])}</p><p>{e(pinned["artists"])}</p><p>Mastered by {e(pinned["mastering"])}<br/>Artwork by {artwork}</p><div class="upcoming-links">{actions}</div></div></article>'
     v=data['current_video']; seen=set(); history=[]
     for video in [v]+data['videos']:
         if video['id'] not in seen: history.append(video);seen.add(video['id'])
