@@ -1,0 +1,130 @@
+{
+  "activities": [
+    {
+      "id": "digitales-modular-workshop-2026-12-27",
+      "title": "Introduction to Modular Synthesis",
+      "date": "2026-12-27",
+      "starts_at": "2026-12-27T16:30:00+04:00",
+      "ends_at": "2026-12-27T17:30:00+04:00",
+      "end_time_confirmed": true,
+      "date_label": "27 December 2026 | 16:30–17:30",
+      "venue": "Art House Gori — 27 Samepo Street, Gori",
+      "description": "An introduction to modular synthesis with AGAVA × Spilled Ambiences, presented as part of DIGITALES 2026 — Mysteries at Art House Gori.",
+      "description_full_en": "DIGITALES 2026 — MYSTERIES\nExperimental Music · Digital Art · Visual Arts\n\nArt House Gori welcomes you to DIGITALES 2026 on 27 December, from 15:00, at 27 Samepo Street, Gori.\n\nThis year’s theme, “Mysteries”, is inspired by Edvard Munch’s visual art and Knut Hamsun’s novel Mysteries. Through music and digital art, the festival explores the inner world, memories, dreams and imagination.\n\nPROGRAMME\n\n15:00–16:00 — Lecture: “Norwegian–Georgian Mosaic”, Sopio Kilasonia.\n\n16:00 — Opening of the audiovisual installation AURORA / “Tsiali”, by Oto Gvritishvili. A visual installation accompanied by Norwegian atmospheric jazz.\n\n16:30–17:30 — Workshop: “Introduction to Modular Synthesis”, AGAVA × Spilled Ambiences.\n\n18:00–18:45 — Audiovisual performance: TChiri × Chkarosnuli Raketa. “Chiri” (Aleksandre Ikonnikov, Data Tsikaridze) × Niko Gigauri.\n\n19:00–19:30 — Solo audiovisual performance: Himiko / Primordial Exit, “Pulse Trail”.\n\n20:00–21:30 — Audiovisual jam session: Modular Friends × local jazz musicians.\nModular Friends: Masa Trippin, SHOTA, Spilled Ambiences, NEROLIKID, AGAVA.\nVisual artist: Sophie Gvelukashvili.\nJazz musicians: Mikheil Jinisiani, Tornike Lomsadze.\n\nDIGITALES is Art House Gori’s festival, bringing experimental music, digital art and audiovisual practices together since 2024.\n\nOrganised by Art House Gori.\nPoster by Mariam Shalamberidze.",
+      "support": "Workshop 16:30–17:30 · Audiovisual jam 20:00–21:30 · Visuals by Sophie Gvelukashvili.",
+      "image": "assets/digitales-2026-12-27.jpg",
+      "page": "events/2026-12-27-digitales.html",
+      "luma": "https://luma.com/modularfriends",
+      "registration_url": "https://www.instagram.com/p/DhQFkTVCkjz/",
+      "registration_label": "OFFICIAL PROGRAMME",
+      "entry_label": "EXPERIMENTAL AUDIOVISUAL ART FESTIVAL",
+      "ticket_notice": "See Art House Gori’s official announcement for entry details.",
+      "category": "FESTIVAL / GORI",
+      "status": "archived",
+      "completion_confirmed": false,
+      "artists": "AGAVA; Spilled Ambiences",
+      "visuals": "Sophie Gvelukashvili",
+      "source_urls": [
+        "https://www.instagram.com/p/DhQFkTVCkjz/"
+      ],
+      "verification_notes": "Verified against Art House Gori @arthousegori official Instagram caption and original poster on22December2026. Festival starts15:00; final published performance ends21:30. No entry price or registration requirement announced. Poster credit Mariam Shalamberidze. Non-numbered activity; preserve original poster and programme in chronological archive.",
+      "archive_basis": "scheduled_listing_elapsed",
+      "learning_activities": [
+        {
+          "id": "digitales-modular-workshop-2026-12-27",
+          "type": "workshop",
+          "title": "Introduction to Modular Synthesis",
+          "starts_at": "2026-12-27T16:30:00+04:00",
+          "ends_at": "2026-12-27T17:30:00+04:00",
+          "date": "2026-12-27",
+          "date_label": "27 December 2026 | 16:30–17:30",
+          "description": "An introduction to modular synthesis with AGAVA × Spilled Ambiences, presented as part of DIGITALES 2026 — Mysteries at Art House Gori.",
+          "artists": "AGAVA; Spilled Ambiences"
+        }
+      ],
+      "type": "workshop",
+      "source_event_id": "digitales-2026-12-27",
+      "sources": [
+        {
+          "label": "Event details",
+          "url": "events/2026-12-27-digitales.html"
+        },
+        {
+          "label": "Official announcement",
+          "url": "https://www.instagram.com/p/DhQFkTVCkjz/"
+        }
+      ],
+      "display_status": "past activity"
+    },
+    {
+      "id": "rebel-studio-workshop-batumi",
+      "title": "Rebel Studio Workshop — Wayward Atom",
+      "date": "2026-12-26",
+      "date_label": "26 December 2026 | 20:00",
+      "venue": "Rebel Studio · Batumi, Georgia",
+      "artists": "Wayward Atom / Nika Gogiashvili",
+      "visuals": "",
+      "description": "A workshop with Wayward Atom covering Ableton techniques for techno production and the basics of modular synthesizers. Supported by Modular Friends. Lighting design and photography by @aristo.catt.",
+      "image": "assets/workshops/rebel-studio-batumi.webp",
+      "image_kind": "Original workshop documentation",
+      "sources": [
+        {
+          "label": "Workshop documentation",
+          "url": "https://www.instagram.com/p/DhcfUdZDYo6/"
+        },
+        {
+          "label": "Original announcement",
+          "url": "https://www.instagram.com/p/DhYCBGNoNte/"
+        },
+        {
+          "label": "Wayward Atom",
+          "url": "https://www.instagram.com/wayward.atom/"
+        },
+        {
+          "label": "Photography / lighting — @aristo.catt",
+          "url": "https://www.instagram.com/aristo.catt/"
+        }
+      ],
+      "learning_categories": [
+        "workshop"
+      ],
+      "status": "archived",
+      "verification_notes": "Owner confirmed26December2026 in this conversation. Original announcement confirms20:00; caption month notation11.26 conflicts with owner-confirmed date, so do not reuse it. Documentation confirms Wayward Atom workshop, Modular Friends support and @aristo.catt lighting/photography. No finish time or street address supplied.",
+      "type": "workshop",
+      "source_event_id": "rebel-studio-workshop-batumi",
+      "display_status": "past activity"
+    },
+    {
+      "id": "meetup-2026-12-05",
+      "title": "MODULAR FRIENDS MEETUP",
+      "date": "2026-12-05",
+      "starts_at": "2026-12-05T16:00:00+04:00",
+      "ends_at": "2026-12-05T22:00:00+04:00",
+      "date_label": "5 December 2026 | 16:00",
+      "venue": "Plant Lovers — Niaghvari St. 4A, Tbilisi",
+      "description": "Explore modular synthesis, meet the artists and join a collective live jam session.",
+      "support": "Donations are welcome. All donations support Modular Friends.",
+      "image": "assets/mf-meetup-2026-12-05.webp",
+      "page": "events/2026-12-05-meetup.html",
+      "luma": "https://luma.com/afkx210b",
+      "ra": "https://ra.co/events/2595834",
+      "status": "archived",
+      "completion_confirmed": true,
+      "artists": "",
+      "visuals": "",
+      "media_folder": "https://drive.google.com/drive/folders/1UWl5vNSR0gk993TBNXdiGFP-sjynUVpk",
+      "learning_categories": [
+        "meetup"
+      ],
+      "type": "meetup",
+      "source_event_id": "meetup-2026-12-05",
+      "sources": [
+        {
+          "label": "Event details",
+          "url": "events/2026-12-05-meetup.html"
+        }
+      ],
+      "display_status": "past activity"
+    }
+  ]
+}

@@ -328,7 +328,55 @@
       ],
       "verification_notes": "Verified against Art House Gori @arthousegori official Instagram caption and original poster on22December2026. Festival starts15:00; final published performance ends21:30. No entry price or registration requirement announced. Poster credit Mariam Shalamberidze. Non-numbered activity; preserve original poster and programme in chronological archive.",
       "archive_basis": "scheduled_listing_elapsed",
-      "media_folder": ""
+      "media_folder": "",
+      "learning_activities": [
+        {
+          "id": "digitales-modular-workshop-2026-12-27",
+          "type": "workshop",
+          "title": "Introduction to Modular Synthesis",
+          "starts_at": "2026-12-27T16:30:00+04:00",
+          "ends_at": "2026-12-27T17:30:00+04:00",
+          "date": "2026-12-27",
+          "date_label": "27 December 2026 | 16:30–17:30",
+          "description": "An introduction to modular synthesis with AGAVA × Spilled Ambiences, presented as part of DIGITALES 2026 — Mysteries at Art House Gori.",
+          "artists": "AGAVA; Spilled Ambiences"
+        }
+      ]
+    },
+    {
+      "id": "rebel-studio-workshop-batumi",
+      "title": "Rebel Studio Workshop — Wayward Atom",
+      "date": "2026-12-26",
+      "date_label": "26 December 2026 | 20:00",
+      "venue": "Rebel Studio · Batumi, Georgia",
+      "artists": "Wayward Atom / Nika Gogiashvili",
+      "visuals": "",
+      "description": "A workshop with Wayward Atom covering Ableton techniques for techno production and the basics of modular synthesizers. Supported by Modular Friends. Lighting design and photography by @aristo.catt.",
+      "image": "assets/workshops/rebel-studio-batumi.webp",
+      "image_kind": "Original workshop documentation",
+      "sources": [
+        {
+          "label": "Workshop documentation",
+          "url": "https://www.instagram.com/p/DhcfUdZDYo6/"
+        },
+        {
+          "label": "Original announcement",
+          "url": "https://www.instagram.com/p/DhYCBGNoNte/"
+        },
+        {
+          "label": "Wayward Atom",
+          "url": "https://www.instagram.com/wayward.atom/"
+        },
+        {
+          "label": "Photography / lighting — @aristo.catt",
+          "url": "https://www.instagram.com/aristo.catt/"
+        }
+      ],
+      "learning_categories": [
+        "workshop"
+      ],
+      "status": "archived",
+      "verification_notes": "Owner confirmed26December2026 in this conversation. Original announcement confirms20:00; caption month notation11.26 conflicts with owner-confirmed date, so do not reuse it. Documentation confirms Wayward Atom workshop, Modular Friends support and @aristo.catt lighting/photography. No finish time or street address supplied."
     },
     {
       "id": "selector-2026-12-23",
@@ -514,7 +562,10 @@
         }
       ],
       "verification_notes": "Completion confirmed from official event sources.",
-      "media_folder": "https://drive.google.com/drive/folders/1UWl5vNSR0gk993TBNXdiGFP-sjynUVpk"
+      "media_folder": "https://drive.google.com/drive/folders/1UWl5vNSR0gk993TBNXdiGFP-sjynUVpk",
+      "learning_categories": [
+        "meetup"
+      ]
     },
     {
       "id": "suphevs",

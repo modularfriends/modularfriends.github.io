@@ -43,7 +43,14 @@ def build(now=None):
             sources=[{'label':label,'url':item[key]} for label,key in [('Event details','page'),('Luma','luma'),('Resident Advisor','ra'),('Registration','registration_url')] if item.get(key)]
             record=dict(id=item['id'],title=item['title'],date=item['date'],date_label=item['date_label'],venue=item['venue'],artists=item.get('artists',''),visuals=item.get('visuals',''),description=item['description']+' '+item['support'],description_full_en=item.get('description_full_en',item['description']),image=item['image'],image_kind='Original event poster',sources=sources,verification_notes=item.get('verification_notes',''),archive_basis=item.get('archive_basis','completion_confirmed'),media_folder=item.get('media_folder',''))
             existing=next((i for i,x in enumerate(archive['events']) if x['id']==item['id']),None)
+            # Preserve learning classification when records enter the past archive.
+            for key in ('learning_categories','learning_activities'):
+                if key in item:record[key]=item[key]
             if existing is None: archive['events'].append(record);changed=True
+            else:
+                for key in ('learning_categories','learning_activities'):
+                    if key in item and archive['events'][existing].get(key)!=item[key]:
+                        archive['events'][existing][key]=item[key];changed=True
             # Preserve all subsequently supplied historical media/credits.
     if lifecycle_changed: save('content/site-updates.json',data)
     if changed:
@@ -85,6 +92,10 @@ def build(now=None):
     videos=''.join(f'<li><a href="https://www.youtube.com/watch?v={e(x["id"])}">{e(x["title"])}</a></li>' for x in history[2:])
     latest='<div class="mf-latest-videos" id="latest-video">'+''.join(f'<figure class="mf-latest-video"><figcaption>NEW VIDEO / OUT NOW</figcaption>{embed(video)}<h4>{e(video["title"])}</h4><p>Visuals: {links(video["visuals"])}<br/>Sound: {links(video["sound"])}</p><a class="mf-youtube-link" href="https://www.youtube.com/watch?v={e(video["id"])}">WATCH ON YOUTUBE ↗</a></figure>' for video in history[:2])+f'</div><ul class="mf-previous-videos">{videos}</ul>'
     page=replace((ROOT/'shop.html').read_text(),'TICKETS',ticket);page=replace(page,'VIDEO',latest);(ROOT/'shop.html').write_text(page)
+    # Learning pages share the same source records and lifecycle clock.
+    import runpy
+    runpy.run_path(str(ROOT/'scripts/build-workshops.py'))['build'](now=now)
 if __name__=='__main__': build()
+
 
 

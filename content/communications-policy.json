@@ -1,0 +1,23 @@
+{
+  "timezone": "Asia/Tbilisi",
+  "calendar_id": "cal-SofAFcHNVAB77BL",
+  "official_account": "mfmodularfriends@gmail.com",
+  "languages": [
+    "ka",
+    "en"
+  ],
+  "schedule_on_announcement": true,
+  "default_reminder": {
+    "relative_day": -1,
+    "local_time": "10:00"
+  },
+  "late_announcement": "If the normal reminder time has passed but the event is still future, send the verified announcement immediately; never after the event starts.",
+  "expired_event": "Do not send a late invitation, catch-up announcement or substitute recap. Report a missed reminder to the owner only.",
+  "eligibility": "Use native Luma calendar newsletter subscribers and unsubscribe handling. Do not substitute guest blasts or import contacts.",
+  "deduplication_key": "calendar_id + event_id + occurrence_start + purpose",
+  "native_schedule_verification_required": true,
+  "publication_workflow": "When publishing an authorised event, create/update its one bilingual Luma newsletter in that same workflow, save native Scheduled status/time/audience and provider ID, then verify Sent after due time. Draft is never Scheduled.",
+  "classification": "Explicit workshop, lecture, talk or meetup category / learning_activities goes to /workshops/ as well as normal events lifecycle.",
+  "registration_cta": false
+}
+
