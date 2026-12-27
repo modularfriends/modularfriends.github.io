@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "audit": {
     "instagram_profile": "https://www.instagram.com/modular_friends/",
     "visible_profile_posts_reviewed": 106,
@@ -300,6 +300,66 @@
     }
   ],
   "events": [
+    {
+      "id": "digitales-2026-12-27",
+      "title": "DIGITALES 2026 — Mysteries",
+      "date": "2026-12-27",
+      "date_label": "27 December 2026 | 15:00–21:30",
+      "venue": "Art House Gori — 27 Samepo Street, Gori",
+      "artists": "Masa Trippin; SHOTA; Spilled Ambiences; NEROLIKID; AGAVA; Mikheil Jinisiani; Tornike Lomsadze",
+      "visuals": "Sophie Gvelukashvili",
+      "description": "Experimental music, digital art and audiovisual performances. AGAVA × Spilled Ambiences lead an introduction to modular synthesis at 16:30; Modular Friends × local jazz musicians perform an audiovisual jam at 20:00. Workshop 16:30–17:30 · Audiovisual jam 20:00–21:30 · Visuals by Sophie Gvelukashvili.",
+      "description_full_en": "DIGITALES 2026 — MYSTERIES\nExperimental Music · Digital Art · Visual Arts\n\nArt House Gori welcomes you to DIGITALES 2026 on 27 December, from 15:00, at 27 Samepo Street, Gori.\n\nThis year’s theme, “Mysteries”, is inspired by Edvard Munch’s visual art and Knut Hamsun’s novel Mysteries. Through music and digital art, the festival explores the inner world, memories, dreams and imagination.\n\nPROGRAMME\n\n15:00–16:00 — Lecture: “Norwegian–Georgian Mosaic”, Sopio Kilasonia.\n\n16:00 — Opening of the audiovisual installation AURORA / “Tsiali”, by Oto Gvritishvili. A visual installation accompanied by Norwegian atmospheric jazz.\n\n16:30–17:30 — Workshop: “Introduction to Modular Synthesis”, AGAVA × Spilled Ambiences.\n\n18:00–18:45 — Audiovisual performance: TChiri × Chkarosnuli Raketa. “Chiri” (Aleksandre Ikonnikov, Data Tsikaridze) × Niko Gigauri.\n\n19:00–19:30 — Solo audiovisual performance: Himiko / Primordial Exit, “Pulse Trail”.\n\n20:00–21:30 — Audiovisual jam session: Modular Friends × local jazz musicians.\nModular Friends: Masa Trippin, SHOTA, Spilled Ambiences, NEROLIKID, AGAVA.\nVisual artist: Sophie Gvelukashvili.\nJazz musicians: Mikheil Jinisiani, Tornike Lomsadze.\n\nDIGITALES is Art House Gori’s festival, bringing experimental music, digital art and audiovisual practices together since 2024.\n\nOrganised by Art House Gori.\nPoster by Mariam Shalamberidze.",
+      "image": "assets/digitales-2026-12-27.jpg",
+      "image_kind": "Original event poster",
+      "sources": [
+        {
+          "label": "Event details",
+          "url": "events/2026-12-27-digitales.html"
+        },
+        {
+          "label": "Luma",
+          "url": "https://luma.com/modularfriends"
+        },
+        {
+          "label": "Registration",
+          "url": "https://www.instagram.com/p/DhQFkTVCkjz/"
+        }
+      ],
+      "verification_notes": "Verified against Art House Gori @arthousegori official Instagram caption and original poster on22December2026. Festival starts15:00; final published performance ends21:30. No entry price or registration requirement announced. Poster credit Mariam Shalamberidze. Non-numbered activity; preserve original poster and programme in chronological archive.",
+      "archive_basis": "scheduled_listing_elapsed",
+      "media_folder": ""
+    },
+    {
+      "id": "selector-2026-12-23",
+      "title": "One More Record — OMR 003 Special Episode",
+      "date": "2026-12-23",
+      "date_label": "23 December 2026 | 21:00",
+      "venue": "SELECTOR — 14 Giorgi Leonidze Street, Tbilisi",
+      "artists": "AGAVA; Spilled Ambiences; Wayward Atom",
+      "visuals": "",
+      "description": "AGAVA, Spilled Ambiences and Wayward Atom explore modular synthesis and live electronic music in a special edition of SELECTOR’s in-store broadcast series. Recorded at SELECTOR; coming to YouTube and SoundCloud.",
+      "description_full_en": "“One More Record” continues with another special episode, this time exploring the world of modular synthesis and live electronic music.\n\nMoving beyond the selection of recorded music towards the creation of sound in real time, SELECTOR welcomes Modular Friends — AGAVA, Spilled Ambiences and Wayward Atom.\n\nWhile vinyl remains at the core of the broadcast series, its curiosity extends beyond formats, embracing different approaches to sound and musical expression.\n\nRecorded within the walls of SELECTOR, Tbilisi. Coming to YouTube and SoundCloud.\n\nOMR 003 Special Episode — AGAVA, Spilled Ambiences & Wayward Atom.\n23 December 2026, 21:00\n14 Giorgi Leonidze Street, Tbilisi.\n\nAGAVA is an experimental modular synthesizer project dedicated to live performance. AGAVA brings together resonance, rough electronic textures, ambient soundscapes, noise and improvisation. Every set develops in real time, encouraging deep listening and a different experience each time.\n\nSpilled Ambiences is the project of Shalva (Shako) Dzebisashvili — a Tbilisi-based musician and sound artist. His practice spans DJing, sound engineering, live ambient performance and music for installations, theatre and film. Field recordings and synthesis connect organic sounds with electronic textures.\n\nNika Gogiashvili (Wayward Atom) is a Georgian musician from Batumi. Originally active as a guitarist and session musician, he later moved toward electronic sound. As Wayward Atom, he explores modular synthesis through complex signal paths, rhythm, texture and live improvisation.",
+      "image": "assets/selector-2026-12-23.jpg",
+      "image_kind": "Original event poster",
+      "sources": [
+        {
+          "label": "Event details",
+          "url": "events/2026-12-23-selector.html"
+        },
+        {
+          "label": "Luma",
+          "url": "https://luma.com/modularfriends"
+        },
+        {
+          "label": "Registration",
+          "url": "https://www.instagram.com/p/DhQUqzNEXsW/"
+        }
+      ],
+      "verification_notes": "Verified against SELECTOR @selector.tbilisi official Instagram caption and original poster on 22 December 2026. Start21:00 confirmed. No finish time or entry price announced. Midnight ends_at is listing expiry only, never a claimed performance end. Owner authorizes chronological archiving after elapsed listing. No edition number.",
+      "archive_basis": "scheduled_listing_elapsed",
+      "media_folder": ""
+    },
     {
       "id": "suphevs-2026-12-17",
       "title": "Tete Noise × Shota × AGAVA",

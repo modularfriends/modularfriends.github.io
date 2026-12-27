@@ -158,14 +158,15 @@
       "entry_label": "LIVE MODULAR / IN-STORE BROADCAST",
       "ticket_notice": "See SELECTOR’s official announcement for entry details.",
       "category": "LIVE MODULAR / SELECTOR",
-      "status": "upcoming",
+      "status": "archived",
       "completion_confirmed": false,
       "artists": "AGAVA; Spilled Ambiences; Wayward Atom",
       "visuals": "",
       "source_urls": [
         "https://www.instagram.com/p/DhQUqzNEXsW/"
       ],
-      "verification_notes": "Verified against SELECTOR @selector.tbilisi official Instagram caption and original poster on 22 December 2026. Start21:00 confirmed. No finish time or entry price announced. Midnight ends_at is listing expiry only, never a claimed performance end. Owner authorizes chronological archiving after elapsed listing. No edition number."
+      "verification_notes": "Verified against SELECTOR @selector.tbilisi official Instagram caption and original poster on 22 December 2026. Start21:00 confirmed. No finish time or entry price announced. Midnight ends_at is listing expiry only, never a claimed performance end. Owner authorizes chronological archiving after elapsed listing. No edition number.",
+      "archive_basis": "scheduled_listing_elapsed"
     },
     {
       "id": "digitales-2026-12-27",
@@ -187,14 +188,15 @@
       "entry_label": "EXPERIMENTAL AUDIOVISUAL ART FESTIVAL",
       "ticket_notice": "See Art House Gori’s official announcement for entry details.",
       "category": "FESTIVAL / GORI",
-      "status": "upcoming",
+      "status": "archived",
       "completion_confirmed": false,
       "artists": "Masa Trippin; SHOTA; Spilled Ambiences; NEROLIKID; AGAVA; Mikheil Jinisiani; Tornike Lomsadze",
       "visuals": "Sophie Gvelukashvili",
       "source_urls": [
         "https://www.instagram.com/p/DhQFkTVCkjz/"
       ],
-      "verification_notes": "Verified against Art House Gori @arthousegori official Instagram caption and original poster on22December2026. Festival starts15:00; final published performance ends21:30. No entry price or registration requirement announced. Poster credit Mariam Shalamberidze. Non-numbered activity; preserve original poster and programme in chronological archive."
+      "verification_notes": "Verified against Art House Gori @arthousegori official Instagram caption and original poster on22December2026. Festival starts15:00; final published performance ends21:30. No entry price or registration requirement announced. Poster credit Mariam Shalamberidze. Non-numbered activity; preserve original poster and programme in chronological archive.",
+      "archive_basis": "scheduled_listing_elapsed"
     }
   ],
   "current_video": {
