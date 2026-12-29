@@ -1,0 +1,32 @@
+/* Learning products lead; the activity archive remains compact and secondary. */
+body.learn-page{background:#fff;color:#111;font-size:14px;line-height:1.6}
+.learn-page main{margin-top:46px}
+.learn-page h1{font-size:clamp(48px,7vw,86px);margin:22px 0}
+.learn-page main>.intro{font-size:14px;line-height:1.65;max-width:620px;margin:22px 0 28px}
+.learn-topics{display:flex;flex-wrap:wrap;gap:12px 26px;margin:0 0 46px;font-size:10px;font-weight:700;letter-spacing:.05em}
+.learn-heading{font-size:clamp(24px,3vw,34px);line-height:1.1;letter-spacing:-.035em;margin:0 0 14px}
+.learn-page #workshops>p{font-size:13px;max-width:640px;margin:0 0 22px}
+#learning-products,#workshops,#courses,#resources{scroll-margin-top:120px}
+.learn-products{margin:0 0 56px;padding-top:24px;border-top:1px solid #111}
+.learn-products>.eyebrow{font-size:10px;margin-bottom:16px}
+.learn-plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.learn-plans article{min-width:0}
+.learn-plans h3{font-size:19px;line-height:1.2;letter-spacing:-.025em;margin:0 0 12px}
+.learn-plans p{font-size:13px;line-height:1.65;max-width:52ch;margin:0}
+.learn-plans .eyebrow{font-size:9px;margin-bottom:10px}
+.learn-page .section-title{font-size:10px;margin:28px 0 0;padding-bottom:14px}
+.learn-activity-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.learn-page .activity{display:flex;flex-direction:column;gap:18px;padding:20px 0 24px;min-width:0;align-items:stretch;border-bottom:1px solid #aaa}
+.learn-page .activity figure{height:230px;margin:0}
+.learn-page .activity figure>a{display:block;height:100%}
+.learn-page .activity img{width:100%;height:100%;max-height:none;object-fit:contain;object-position:center}
+.learn-page .activity-copy{display:flex;flex-direction:column;flex:1;min-width:0}
+.learn-page .activity .eyebrow{font-size:9px;margin:0 0 8px}
+.learn-page .activity .date{font-size:10px;margin:0 0 10px;letter-spacing:.04em}
+.learn-page .activity h2{font-size:24px;line-height:1.15;letter-spacing:-.03em;min-height:2.3em;margin:0 0 12px}
+.learn-page .activity p{font-size:12px;line-height:1.65;margin:0 0 12px}
+.learn-page .activity nav{font-size:9px;gap:4px 14px;margin-top:auto;padding-top:10px}
+.learn-page .activity nav a{padding:4px 0}
+.learn-contact{font-size:10px;font-weight:700;margin-top:30px}
+@media(max-width:900px) and (min-width:651px){.learn-activity-grid{gap:18px}.learn-page .activity h2{font-size:21px}.learn-page .activity figure{height:200px}}
+@media(max-width:650px){.learn-page main{margin-top:32px}.learn-page h1{font-size:14vw}.learn-plans{grid-template-columns:1fr;gap:24px}.learn-products{margin-bottom:42px}.learn-topics{gap:12px 18px;margin-bottom:32px}.learn-activity-grid{grid-template-columns:1fr;gap:10px}.learn-page .activity{gap:16px}.learn-page .activity figure{height:230px}.learn-page .activity h2{font-size:24px;min-height:0}.learn-page .activity p{font-size:13px}.learn-page .activity nav{font-size:10px}}

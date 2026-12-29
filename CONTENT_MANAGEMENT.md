@@ -311,3 +311,10 @@ ONE finite capacity-fill task Automation_ca90b8929eb88191bfa4ec702ebc4f58 enable
 - LEARN uses the same verified learning activity records and lifecycle as /workshops/. Existing workshop links stay valid. Current activities: DIGITALES27December, RebelStudio26December, Meetup5December. Courses & Guides and Learning Resources are explicitly in development; do not invent products, prices, launch dates or purchase links.
 - scripts/build-workshops.py builds both learning routes and invokes scripts/build-navigation.py. Primary navigation derives from current index.html and applies to Shop, learning routes, Vol.1, privacy and historical event pages. Keep every internal navigation link in the same tab. Standalone pages use assets/site-navigation.css and the existing shared mobile toggle script. Do not overwrite other Work content with old source snapshots.
 - The Luma calendar remains the active subscription mechanism, including its consent/unsubscribe handling. No messages or new mailing automation were sent/created by this navigation change.
+
+
+## LEARN presentation — owner update 29 December 2026
+
+- Use white or black only for the learning page background; do not restore the previous warm grey/beige. assets/learn.css owns the LEARN presentation.
+- Intro/supporting copy is compact. Past activities form three equal desktop columns, with 230px uncropped image areas and 24px titles; collapse to readable single-column cards on phones. Keep original media, descriptions, source links and chronological order.
+- Courses and purchasable digital learning resources have first position above Workshops & Talks / Past Activities. Replace the honest in-development notices with confirmed available products when ready; never append purchasable products below the archive, fabricate availability/prices, or add dead purchase links. This update publishes no products or payments.
