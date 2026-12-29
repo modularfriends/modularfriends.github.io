@@ -90,7 +90,9 @@ header.top nav a{padding:8px 0;white-space:nowrap;font-size:10px}
     plans='''<section class="learn-products" id="learning-products" aria-labelledby="learning-products-title"><h2 class="learn-heading" id="learning-products-title">COURSES &amp; RESOURCES.</h2><div class="learn-plans"><article id="courses"><p class="eyebrow">IN DEVELOPMENT</p><h3>Courses &amp; Guides</h3><p>Sound fundamentals, audio terminology and modular synthesis. Courses and guides in Georgian and English are in development.</p></article><article id="resources"><p class="eyebrow">IN DEVELOPMENT</p><h3>Learning Resources</h3><p>Digital guides, practical exercises and other learning products will be added here as they become available.</p></article></div></section>'''
     learn=learn.replace(future_html+past_html,plans+activities+'<p class="learn-contact"><a href="/#contact">WORKSHOP BOOKINGS &amp; LEARNING UPDATES ↗</a></p>',1)
     learn=learn.replace('<body>','<body class="learn-page">',1)
-    learn=learn.replace('</head>','<link rel="stylesheet" href="/assets/learn.css?v=20261229-compact"></head>',1)
+    learn=learn.replace('</head>','<link rel="stylesheet" href="/assets/learn.css?v=20261229-mobile"></head>',1)
+    learn=learn.replace('layout-refinement.js?v=20261214-menu','layout-refinement.js?v=20261229-mobile')
+    learn=learn.replace('</head>','<link rel="stylesheet" href="/assets/site-navigation.css?v=20261229-mobile"></head>',1)
     (ROOT/'learn').mkdir(exist_ok=True)
     (ROOT/'learn/index.html').write_text(learn)
     (ROOT/'content/workshops-index.json').write_text(json.dumps({'activities':future+past},ensure_ascii=False,indent=2)+'\n')

@@ -318,3 +318,8 @@ ONE finite capacity-fill task Automation_ca90b8929eb88191bfa4ec702ebc4f58 enable
 - Use white or black only for the learning page background; do not restore the previous warm grey/beige. assets/learn.css owns the LEARN presentation.
 - Intro/supporting copy is compact. Past activities form three equal desktop columns, with 230px uncropped image areas and 24px titles; collapse to readable single-column cards on phones. Keep original media, descriptions, source links and chronological order.
 - Courses and purchasable digital learning resources have first position above Workshops & Talks / Past Activities. Replace the honest in-development notices with confirmed available products when ready; never append purchasable products below the archive, fabricate availability/prices, or add dead purchase links. This update publishes no products or payments.
+
+
+## Mobile verification is mandatory — owner update 29 December 2026
+
+Every website edit must adapt and verify affected mobile pages as well as desktop. Follow AGENTS.md. Use the unlisted noindex /tests/responsive.html preview for actual 320/375/390/430px page viewports, plus tablet768 and desktop1280. Check overflow, legibility, image proportions, tap targets, menu close/reopen/navigation and product-first ordering. Never report desktop-only checks as mobile verified. LEARN mobile CSS and its sticky-header anchor offset are maintained with the shared navigation; preserve white background and verified archive information.
