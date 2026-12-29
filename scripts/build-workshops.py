@@ -76,6 +76,20 @@ header.top nav a{padding:8px 0;white-space:nowrap;font-size:10px}
     html=html.replace('</body>','<script src="/assets/layout-refinement.js?v=20261214-menu" defer></script></body>')
     (ROOT/'workshops').mkdir(exist_ok=True)
     (ROOT/'workshops/index.html').write_text(html)
+    # LEARN is the education hub. Both routes use these same verified records.
+    learn=html.replace('<title>Workshops &amp; Talks | Modular Friends</title>','<title>Learn | Modular Friends</title>')
+    learn=learn.replace('href="https://modularfriends.github.io/workshops/"','href="https://modularfriends.github.io/learn/"')
+    learn=learn.replace('content="Workshops, lectures, talks and community meetups exploring modular synthesis, sound and creative practice."','content="Explore Modular Friends workshops, talks and meetups, with courses, guides and digital learning resources in development."')
+    learn=learn.replace('<h1>WORKSHOPS<br>&amp; TALKS.</h1>','<h1>LEARN.</h1>')
+    learn=learn.replace('<p class="intro">Workshops and open conversations around modular synthesis, sound and creative practice. Explore our lectures, talks and community meetups.</p>','<p class="intro">Explore sound, modular synthesis and creative practice through workshops, lectures, open conversations and shared learning.</p><nav class="learn-topics" aria-label="Learning areas"><a href="#workshops">WORKSHOPS &amp; TALKS ↓</a><a href="#courses">COURSES &amp; GUIDES ↓</a><a href="#resources">LEARNING RESOURCES ↓</a></nav>')
+    activities='<section id="workshops" aria-labelledby="workshops-title"><h2 class="learn-heading" id="workshops-title">WORKSHOPS &amp; TALKS.</h2><p>Practical sessions, lectures and community meetups. Browse our activities below.</p>'+future_html+past_html+'</section>'
+    plans='''<section class="learn-plans" aria-label="In development"><article id="courses"><p class="eyebrow">IN DEVELOPMENT</p><h2>COURSES &amp; GUIDES.</h2><p>Sound fundamentals, audio terminology and modular synthesis. Courses and guides in Georgian and English are in development.</p></article><article id="resources"><p class="eyebrow">IN DEVELOPMENT</p><h2>LEARNING RESOURCES.</h2><p>Digital guides, practical exercises and other learning products will be added here as they become available.</p></article></section><p class="learn-contact"><a href="/#contact">WORKSHOP BOOKINGS &amp; LEARNING UPDATES ↗</a></p>'''
+    learn=learn.replace(future_html+past_html,activities+plans,1)
+    learn=learn.replace('</style>','''
+.learn-topics{display:flex;flex-wrap:wrap;gap:14px 28px;margin:-25px 0 65px;font-size:12px;font-weight:700;letter-spacing:.04em}.learn-heading{font-size:clamp(28px,4vw,50px);line-height:1.05;letter-spacing:-.04em;margin:0 0 20px}#workshops,#courses,#resources{scroll-margin-top:125px}.learn-plans{display:grid;grid-template-columns:1fr 1fr;gap:50px;margin:70px 0 40px}.learn-plans article{min-width:0;border-top:1px solid #aaa;padding-top:24px}.learn-plans h2{font-size:clamp(25px,3vw,38px);line-height:1.1;letter-spacing:-.03em}.learn-plans p{max-width:50ch}.learn-contact{font-size:12px;font-weight:700}@media(max-width:650px){.learn-plans{grid-template-columns:1fr;gap:30px}.learn-topics{margin-bottom:45px}}
+</style>''',1)
+    (ROOT/'learn').mkdir(exist_ok=True)
+    (ROOT/'learn/index.html').write_text(learn)
     (ROOT/'content/workshops-index.json').write_text(json.dumps({'activities':future+past},ensure_ascii=False,indent=2)+'\n')
     home=ROOT/'index.html'
     page=home.read_text()
@@ -84,6 +98,9 @@ header.top nav a{padding:8px 0;white-space:nowrap;font-size:10px}
     if old in page:page=page.replace(old,new,1)
     elif new not in page:raise ValueError('Workshops entry point changed; refusing blind replacement')
     home.write_text(page)
+    import runpy
+    runpy.run_path(str(ROOT/'scripts/build-navigation.py'))['build']()
     return records
 
 if __name__=='__main__':build()
+
