@@ -362,3 +362,21 @@ Published exactly once via official native Buffer channel6af7232862b70b94b01b8c7
 Native Instagram Awaiting responses dialog verified five collaboration invitations: wayward.atom, spilled_ambiences, zamasatrippin, shotik_oo, nerolikid. All pending at check; no claim of acceptance. AGAVA/levan_shan is not a collaborator and is image-tagged. Image tags saved and visible live: levan_shan, _____t___u___s__a__, yamadatesla, theta_vi, yomindland. Caption contains20verified artist mentions, with AGAVA intentionally also in image tags. Exact approved gratitude to musicians/visual artists/organising team/listeners and Vol.1 coming-soon copy preserved, KA first/EN second. Artist names without verified handles not guessed.
 
 Native Instagram composer failed before publication with Something went wrong; no share attempted there. vidIQ image upload succeeded at0credits (image04dd41d0-1033-49de-93da-da31dc4170b7), draft validation rejected5collaborators (max3); no draft or post created via vidIQ. Buffer supports5collaborators and was used for the sole actual publication. Native photo editor supports20tags; caption supports20mentions, so final distribution is20caption mentions plus5image tags. Do not duplicate or republish this year-review post.
+
+
+## 1 January 2027 — exact 23-asset Trial check
+
+Read canonical shared state v22 and both exact manifests. Official Buffer channel 6af7232862b70b94b01b8c7f initial Queue9/Drafts20/Sent229; Sent history contains the six due campaign Reels once each, GROWTH01–06. GROWTH06 native6b336695f7f5188214d95699 published31Dec18:13:05 Asia/Tbilisi (Metricool UTC timestamp converted); actual official Instagram player and full caption/credits opened and verified: https://www.instagram.com/reel/DhnaB15O_Wm/ . GROWTH05 remains https://www.instagram.com/reel/Dhmib15CNP0/ . No failed or pending campaign post was retried.
+
+Promoted ONLY exact existing GROWTH16 draft native6b336891e0c8933bdcf321c6 in place, target5Jan2027 18:00 Asia/Tbilisi. Unique native DOM ID and Queue/Sent/Drafts history checked; manifest SHA256 c7a093550e39eb93889c8f8fe0dfc4e44ec1a4776ed52f9d001be54bec8dc8bd / Librarylibfile_5c3640a1de24819184e9613b6abd480f retained. Exact full caption, attached video and date/settings read before promotion; reopened from Queue as Edit Post with Move to Drafts / Save, Jan5 18:00, Reel/ManualTrial/Automatic/FeedOFF/AutoTrialOFF/no tags mentions collaborators hashtags. Same provider video6b33687cad5661ec9cd76607 retained before/after, no upload/recreation/substitution or fresh provider-byte SHA claim.
+
+Final Queue10/full/Drafts19/Sent229. Exact campaign:6 confirmed published,10 native scheduled (GROWTH07–16),7 dated capacity drafts (GROWTH17–20 +3YT_CONV);12 old reference drafts untouched. Next GROWTH17 native6b3368be3f9cd9d6012356d3,6Jan10:00. Friday GROWTH08 remains manifest17:00. Original grid, other posts, Vol.1, paused task and unrelated automations preserved. Website content unchanged.
+
+Fresh Metricool7668005 cumulative snapshot (not exact matched24/48h), columns views/reach/saves/shares/avgWatchSeconds/totalWatchSeconds/>3sPercent:
+GROWTH01 1615/1423/3/9/4.234/6088.510/32.7;
+02 446/406/1/0/4.344/1768.268/33.5;
+03 322/299/3/0/3.483/1048.545/33.6;
+04 1144/1001/1/3/4.684/4904.811/43.8;
+05 312/281/0/0/3.295/949.196/28.1;
+06 1868/1608/5/4/4.202/6909.156/35.1.
+Instagram live06 showed98likes/7shares versus lagged Metricool83likes/4shares; keep source distinctions. Retention null. Latest available account day30Dec1739followers/27gained/0lost;29Dec1704/24/2. No per-Reel follower attribution, causal claim or outcome guarantee. Unequal post ages and refresh latency prohibit matched24/48h ranking; no exact checkpoints fabricated.
