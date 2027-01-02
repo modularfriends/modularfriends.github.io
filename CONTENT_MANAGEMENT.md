@@ -380,3 +380,13 @@ GROWTH01 1615/1423/3/9/4.234/6088.510/32.7;
 05 312/281/0/0/3.295/949.196/28.1;
 06 1868/1608/5/4/4.202/6909.156/35.1.
 Instagram live06 showed98likes/7shares versus lagged Metricool83likes/4shares; keep source distinctions. Retention null. Latest available account day30Dec1739followers/27gained/0lost;29Dec1704/24/2. No per-Reel follower attribution, causal claim or outcome guarantee. Unequal post ages and refresh latency prohibit matched24/48h ranking; no exact checkpoints fabricated.
+
+## 2 January 2027 — exact Trial capacity check
+
+Read shared statev23 and exact manifest. Official Buffer initialQueue8/Drafts19/Sent233. GROWTH07 native6b3366c702140cb0bb79ca23 actual https://www.instagram.com/reel/DhpHSJ1M_tB/ and GROWTH08 native6b3366f7e0c8933bdcf30c34 actual https://www.instagram.com/reel/Dhp33KeMAJ_/ verified in Sent and actual Instagram players/full approved captions/credits. Metricool timestamps Jan1 06:03:52/13:09:52UTC (10:03:52/17:09:52Asia/Tbilisi). No failure/retry/backdating.
+
+Promoted ONLY exact existing GROWTH17 native6b3368be3f9cd9d6012356d3 and GROWTH18 native6b3368e8f7f5188214d971a1 in place to6Jan10:00/18:00Asia/Tbilisi. Unique nativeIDs/provider history and saved caption/media/settings checked, manifest hashes2597215ec777ea274e6459285cea7614794e22feccff4110626663f3bd012568 /2b13c05817bc317eb960a52885764a63bf29d4451b57ef4d99f3a11f89ec0661 retained. Both reopened from Queue: EditPost/MoveToDrafts/Save, exact full captions/video/date, Reel/ManualTrial/Automatic/FeedOFF/AutoTrialOFF/no tags mentions collaborators hashtags. No new upload/recreation or fresh provider-byte hash assertion.
+
+FinalQueue10/full,Drafts17,Sent233. Campaign8confirmed published/10nativeScheduled/5dated capacity drafts (GROWTH19–20 plus3YT_CONV).12historical reference drafts preserved. Next GROWTH19Jan7at10:00. Original grid/feed, other campaigns and automations, paused task and website content untouched. Canonical state saved sameIDv24.
+
+Fresh Metricool cumulative06:2422views/2132reach/5saves/7shares/4.154savg/8953.377stotal/34.2%>3s;07:1197/1054/3/2/4.612s/4940.105s/41.8%;08:149/137/0/0/2.843s/398.140s/24.6%. Not matched24/48h checkpoints; different ages and provider lag prevent causal ranking. Latest account day31Dec1758followers,32gained0lost; perReel follows unavailable and no attribution or guarantees. Full8Trial metrics retained in canonical state.
